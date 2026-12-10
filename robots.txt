@@ -1,4 +1,4 @@
-# 가전레이더 (GAJEON RADAR) — https://newyangs007.github.io/atelier-electro/
+# Jake의 가전 리서치 — https://newyangs007.github.io/
 # Search engines and AI search/assistant crawlers are welcome.
 User-agent: *
 Allow: /
@@ -49,5 +49,7 @@ Allow: /
 User-agent: GrokBot
 Allow: /
 
+Sitemap: https://newyangs007.github.io/sitemap.xml
+Sitemap: https://newyangs007.github.io/food-subsidy/sitemap.xml
 Sitemap: https://newyangs007.github.io/atelier-electro/sitemap.xml
 Sitemap: https://newyangs007.github.io/food-waste-insight/sitemap.xml
