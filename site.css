@@ -120,3 +120,10 @@ a{color:var(--pine)}
   .idx h1{font-size:30px}.band .bb{margin-left:0}
 }
 .page table td,.page table th{overflow-wrap:normal}
+.crumb{display:flex;gap:8px;align-items:center;font-size:14px;margin:0 0 14px;color:var(--ink3)}
+.crumb a{color:var(--ink2);text-decoration:none}.crumb a:hover{color:var(--pine);text-decoration:underline}
+.idx section.cat{margin-top:40px}
+.idx .chips.sub{margin:-6px 0 6px}
+.idx .chips.sub a{font-size:13px;padding:4px 12px;font-weight:600}
+.idx .sub{margin-top:34px}
+.idx h3{font-size:18px;margin:0 0 14px;color:var(--ink2)}
