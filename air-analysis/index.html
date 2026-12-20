@@ -63,8 +63,8 @@ main{padding:18px 0 30px}
 .page.on.fromL{animation-name:pgL}
 @keyframes pgR{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
 @keyframes pgL{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
-.page.on>*{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
-.page.on>*:nth-child(2){animation-delay:.06s}.page.on>*:nth-child(3){animation-delay:.12s}.page.on>*:nth-child(4){animation-delay:.18s}.page.on>*:nth-child(n+5){animation-delay:.24s}
+.page.enter>*{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+.page.enter>*:nth-child(2){animation-delay:.06s}.page.enter>*:nth-child(3){animation-delay:.12s}.page.enter>*:nth-child(4){animation-delay:.18s}.page.enter>*:nth-child(n+5){animation-delay:.24s}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .prog{height:2px;background:var(--line);margin-top:2px;border-radius:2px;overflow:hidden}
 .prog i{display:block;height:100%;width:0;background:var(--red);transition:width .45s cubic-bezier(.3,.8,.2,1)}
@@ -228,6 +228,20 @@ body.nob .nbn{display:block}
 @media(max-width:700px){.fl{grid-template-columns:minmax(0,1fr)}.fl div,.fl div:first-child{clip-path:none;border-radius:10px;padding:8px 12px}}
 @media(max-width:900px){.tl{grid-template-columns:minmax(0,1fr)!important}}
 @media(max-width:600px){#dispTable{min-width:0!important}#furnTable{min-width:0!important}#borrowTable{min-width:0!important;table-layout:auto}#borrowTable col{width:auto!important}#borrowTable .c2{display:none}.mo{display:block;margin-top:2px}}
+/* tap feedback */
+.kpi,.card,.pc,.pb,.ld,.p4>div,.dir>div,.sq,.mk>div,.tl>div,.fl>div,.pers>div,.hk>div,.figbox,.smc,.scroll{transition:transform .22s cubic-bezier(.3,.8,.2,1),box-shadow .25s ease,border-color .25s ease}
+.kpi,.card,.pc,.pb,.ld,.p4>div,.dir>div,.sq,.mk>div,.pers>div,.smc,.figbox{cursor:pointer;-webkit-tap-highlight-color:transparent}
+@media(hover:hover){.kpi:hover,.card:hover,.pc:hover,.pb:hover,.ld:hover,.p4>div:hover,.dir>div:hover,.sq:hover,.mk>div:hover,.pers>div:hover,.smc:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgb(0 0 0/.06),0 16px 32px -16px rgb(0 0 0/.28)}}
+.rpl{position:relative;overflow:hidden}
+.rp{position:absolute;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%) scale(0);background:color-mix(in srgb,var(--red) 22%,transparent);animation:rp .6s cubic-bezier(.2,.7,.2,1) forwards;z-index:3}
+@keyframes rp{to{transform:translate(-50%,-50%) scale(1);opacity:0}}
+.tap{animation:tap .45s cubic-bezier(.3,.8,.2,1)}
+@keyframes tap{0%{transform:scale(1)}30%{transform:scale(.975)}100%{transform:scale(1)}}
+.ring{animation:ring .6s ease-out}
+@keyframes ring{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--red) 40%,transparent),var(--sh)}100%{box-shadow:0 0 0 12px transparent,var(--sh)}}
+tbody tr.flash>*{animation:flash .7s ease-out}
+@keyframes flash{0%{background-color:color-mix(in srgb,var(--red) 16%,var(--bg))}100%{}}
+.tl>div.tap b,.fl>div.tap b{color:var(--red)}
 /* act */
 .swot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media(max-width:640px){.swot{grid-template-columns:minmax(0,1fr)}}
@@ -773,6 +787,7 @@ function moveInd(){const b=document.querySelector(`#toc button[data-i="${cur}"]`
 function go(i,push){
   const prev=cur;cur=Math.max(0,Math.min(PAGES.length-1,i));
   PAGES.forEach((p,k)=>{p.classList.toggle('on',k===cur);p.classList.toggle('fromL',k===cur&&cur<prev)});
+  const pg=PAGES[cur];pg.classList.add('enter');clearTimeout(window.__en);window.__en=setTimeout(()=>pg.classList.remove('enter'),900);
   document.body.classList.toggle('nob',nob());document.body.classList.toggle('sel',!!brand&&!nob());
   moveInd();$('progBar').style.width=((cur+1)/PAGES.length*100)+'%';
   document.querySelectorAll('#toc button').forEach((b,k)=>b.setAttribute('aria-current',String(k===cur)));
@@ -789,6 +804,20 @@ $('nextB').addEventListener('click',()=>go(cur+1,true));
 document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select,summary'))return;if(e.key==='ArrowRight')go(cur+1,true);if(e.key==='ArrowLeft')go(cur-1,true);if(e.key==='Escape')setBrand('')});
 addEventListener('hashchange',()=>{const i=ids.indexOf(location.hash.slice(1));if(i>=0&&i!==cur)go(i,false)});
 const ro=new ResizeObserver(()=>{clearTimeout(window.__rt);window.__rt=setTimeout(()=>{drawAll();moveInd()},60)});ro.observe($('main'));document.querySelectorAll('.chart').forEach(c=>ro.observe(c));
+
+/* tap feedback: 모든 박스·표 행 클릭 효과 */
+const TAPSEL='.kpi,.card,.pc,.pb,.ld,.p4>div,.dir>div,.sq,.mk>div,.tl>div,.fl>div,.pers>div,.hk>div';
+const RINGSEL='.figbox,.smc,.scroll,.chart';
+document.addEventListener('pointerdown',e=>{
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const row=e.target.closest('tbody tr');
+  if(row&&!row.classList.contains('cat')){row.classList.remove('flash');void row.offsetWidth;row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),750);return}
+  const el=e.target.closest(TAPSEL);
+  if(el&&el.matches('.tl>div,.fl>div')){el.classList.remove('tap');void el.offsetWidth;el.classList.add('tap');setTimeout(()=>el.classList.remove('tap'),480);return}
+  if(el){const r=el.getBoundingClientRect(),d=Math.max(r.width,r.height)*2.2;el.classList.add('rpl');const s=document.createElement('span');s.className='rp';s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left}px;top:${e.clientY-r.top}px`;el.appendChild(s);setTimeout(()=>s.remove(),650);el.classList.remove('tap');void el.offsetWidth;el.classList.add('tap');setTimeout(()=>el.classList.remove('tap'),480);return}
+  const bx=e.target.closest(RINGSEL);
+  if(bx){const b=bx.closest('.figbox,.smc,.scroll')||bx;b.classList.remove('ring');void b.offsetWidth;b.classList.add('ring');setTimeout(()=>b.classList.remove('ring'),650)}
+},{passive:true});
 const st=ids.indexOf(location.hash.slice(1));document.fonts&&document.fonts.ready.then(moveInd);
 setBrand('');go(st>=0?st:0,false);
 }
