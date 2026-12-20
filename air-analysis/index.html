@@ -41,6 +41,12 @@ nav.toc{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-top:4px
 nav.toc::-webkit-scrollbar{display:none}
 nav.toc button{flex:none;border:0;background:none;color:var(--ink2);font-size:14px;font-weight:600;padding:8px 11px;border-radius:8px;min-height:40px;cursor:pointer;white-space:nowrap}
 nav.toc button .no{font-size:11px;color:var(--ink3);margin-right:4px}
+nav.toc{align-items:center}
+nav.toc .chg{flex:none;display:flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;letter-spacing:.06em;color:var(--red);padding:0 4px 0 10px;white-space:nowrap}
+nav.toc .chg::before{content:"";width:1px;height:18px;background:var(--line);margin-right:6px}
+nav.toc .chg:empty{padding-left:4px}
+nav.toc button.srcb{font-size:12.5px;color:var(--ink3);font-weight:500}
+.ph.sub2{margin-top:34px;padding-top:18px;border-top:2px solid var(--ink)}
 nav.toc{position:relative}
 nav.toc .ind{position:absolute;left:0;top:0;width:0;height:40px;border-radius:8px;background:var(--ink);transition:transform .38s cubic-bezier(.3,.8,.2,1),width .38s cubic-bezier(.3,.8,.2,1);pointer-events:none;z-index:0}
 nav.toc button{position:relative;z-index:1;transition:color .25s,background .2s}
@@ -295,7 +301,7 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
 
 <main class="w" id="main">
 
-<section class="page" id="p-concl" data-t="결론·방향">
+<section class="page" id="p-concl" data-t="결론" data-ch="결론">
   <div class="hero">
     <div class="k">결론 · CEO / 실장 / 실무 공통 · 2027년 4월 1주 출시</div>
     <h1>냉온풍기 + 펫 드라이 + 탁자, 키트 하나로 바꾼다</h1>
@@ -315,87 +321,18 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
   </div>
 </section>
 
-<section class="page" id="p-act" data-t="실행 인사이트" data-nobrand>
-  <div class="ph"><span class="no">실행 인사이트</span><h2>SWOT → 제품 개선 → 마케팅 → PDP</h2></div>
-  <div class="swot" id="swot"></div>
-  <h3 class="sec">개선해야 할 제품 <span class="fine">경쟁 리뷰 불만 → 신제품(안) 사양</span></h3>
-  <div class="scroll"><table class="flow" id="impTable" style="min-width:600px"><colgroup><col style="width:24%"><col style="width:42%"><col></colgroup></table></div>
-  <h3 class="sec">마케팅</h3>
-  <div class="mk" id="mkList"></div>
-  <h3 class="sec">PDP 적용안 <span class="fine">위 → 아래 순서 · 카피(안) · 근거</span></h3>
-  <div class="pdp" id="pdpList"></div>
-  <details><summary>소비자 조사 가설 7개</summary><div class="scroll" style="margin-top:8px"><table id="hypoTable" style="min-width:560px"><colgroup><col style="width:20%"><col style="width:45%"><col></colgroup></table></div></details>
+<section class="page" id="p-spec" data-t="제품·USP" data-ch="경쟁 분석">
+  <div class="ph"><span class="no">제품·스펙</span><h2>살균·소음을 공식 수치로 밝힌 경쟁은 거의 없다</h2><p class="lead"><b>살균 공식 표기 LG뿐 · 최저 소음 공식 LG 25dB, TF200 40dB뿐.</b> 신제품(안)은 냉온풍 + 펫 드라이 + 탁자 키트 외 <b>TBD</b>.</p></div>
+  <p class="hint"><i>브랜드명 누르면 강조</i>★ 최고값 · 괄호 = 출처 · <span class="unp">미공개</span> = 공식몰·다나와·주요 판매처 모두 수치 없음 (26.12.21 재확인)</p>
+  <div class="scroll"><table class="tbl colt" id="specTable" style="min-width:1060px"></table></div>
+  <div class="ph sub2"><span class="no">USP·소구</span><h2>모두 ‘방향 바람’. ‘용도 확장’은 빈칸</h2></div>
+  <p class="hint"><i>브랜드명 누르면 강조</i>공식 페이지 노출 순 · <b>굵게</b> = 그 제품만의 강점</p>
+  <div class="scroll"><table class="tbl colt" id="uspTable" style="min-width:1060px"></table></div>
+  <h3 class="sec">소구 강조도 <span class="fine">● 핵심 ◐ 섹션 ○ 언급 · 경쟁 강도 = ◐ 이상 경쟁 수</span></h3>
+  <div class="scroll"><table class="tbl mx colt" id="mxTable" style="min-width:1060px"></table></div>
 </section>
 
-<section class="page" id="p-pet" data-t="신기능·차별화">
-  <div class="ph"><span class="no">신기능 · 차별화</span><h2>펫 드라이도, 탁자형도 경쟁 7종에는 없다</h2><p class="lead"><b>펫 건조엔 이미 46~76만원을 쓰고, 탁자형 가전은 ‘공기청정’에만 있었다.</b> 냉온풍 탁자형은 처음.</p></div>
-  <div class="kpis" style="margin-bottom:12px">
-    <div class="kpi"><b>455만</b><span>반려견 가구</span></div>
-    <div class="kpi"><b>46~76만</b><span>인기 펫드라이룸 (다나와)</span></div>
-    <div class="kpi"><b>19.9~54.9만</b><span>탁자형 가전 (이케아 ~ LG)</span></div>
-    <div class="kpi"><b class="r">0 / 7</b><span>경쟁 중 펫 드라이·탁자형</span></div>
-  </div>
-  <div class="two eq">
-    <div class="figbox">
-      <h3>① 펫 드라이 · 펫드라이룸 가격 vs 신제품(안)</h3>
-      <p class="fine">다나와 판매가(만원) · 괄호 = 리뷰 수 · 소음(dB) 공개 모델 없음</p>
-      <div class="chart" id="petChart"><svg role="img" aria-label="펫드라이룸 가격 막대 그래프"></svg><div class="tip"></div></div>
-    </div>
-    <div class="figbox">
-      <h3>② 탁자형 · 가구형 가전 선례</h3>
-      <p class="fine">공식 판매 페이지 · 보도자료 기준</p>
-      <div class="scroll" style="margin-top:8px;box-shadow:none"><table id="furnTable" style="min-width:440px"><colgroup><col style="width:30%"><col style="width:22%"><col></colgroup></table></div>
-      <h3 style="margin-top:12px">시사점</h3>
-      <ul class="d">
-        <li><b>탁자형은 ‘인테리어·공간’으로 팔린다</b> · 에어로퍼니처는 오늘의집·팝업으로 판매</li>
-        <li><b>상판 편의</b>(무선충전·무드등) = 꺼 둬도 매일 쓰는 이유</li>
-        <li><b>냉온풍 탁자형은 없다</b> → 첫 자리, LG는 이미 해 본 형태</li>
-      </ul>
-    </div>
-  </div>
-  <div class="grid sec">
-    <div class="card" data-g="shark dreame shinil"><h3>이미 보이는 신호</h3><ul class="d">
-      <li><b>샤크 TF200</b> 리뷰: 반려견에게 따로 쐼, 샤워 후 몸 말림</li>
-      <li><b>드리미</b> MF10, 더현대 펫페어에서 국내 첫 공개</li>
-      <li><b>신일</b> 상품명에 ‘반려동물’</li></ul></div>
-    <div class="card"><h3>키트 구성(안) <span class="tag">조사로 확정</span></h3><ul class="d">
-      <li><b>기본</b> 냉풍·온풍</li><li><b>펫 드라이 노즐</b> 근거리 집중</li><li><b>탁자 키트</b> 상판 결합, 사이드 테이블로</li><li>추가 키트는 조사 후 (가설)</li></ul></div>
-    <div class="card"><h3>리스크</h3><ul class="d">
-      <li>펫 안전·탁자 하중·발열부 접촉 안전 <span class="tbd">TBD</span></li><li>키트 교체 번거로움</li><li>펫 용도 표방 시 인증 <span class="chk">확인필요</span></li></ul></div>
-  </div>
-</section>
-
-<section class="page" id="p-uspup" data-t="USP 강화">
-  <div class="ph"><span class="no">USP 강화</span><h2>경쟁의 좋은 기능은 가져오고, 키트로 묶어 우리 것으로</h2></div>
-  <h3>경쟁 기능 → 신제품(안) 반영 아이디어 <span class="fine">사양은 TBD · 제품명 누르면 강조</span></h3>
-  <div class="scroll"><table class="tbl" id="borrowTable" style="min-width:760px"><colgroup><col style="width:150px"><col style="width:150px"><col><col style="width:130px"></colgroup></table></div>
-  <h3 class="sec">USP를 이렇게 높인다</h3>
-  <div class="ladder" id="uspLadder"></div>
-</section>
-
-<section class="page" id="p-mkt" data-t="4P·로드맵">
-  <div class="ph"><span class="no">4P · 로드맵</span><h2>베스트샵에서 보여 주고, LG.com에서 먼저 판다</h2><p class="lead"><b>전용 채널 = 오픈마켓 최저가 경쟁 없음.</b> 할인 대신 키트 혜택으로 가격을 지킨다.</p></div>
-  <div class="p4" id="p4"></div>
-  <h3 class="sec">출시 로드맵 <span class="fine">26.12 착수 · 27.4 1주 출시 · ✓ 진행됨 · 나머지 (안)</span></h3>
-  <div class="tl" id="timeline"></div>
-  <h3 class="sec">인스토어 전시 <span class="tag" style="background:var(--red);color:#fff">논의 필요</span> <span class="fine">별도 전시존 vs 생활가전 매대 근처</span></h3>
-  <div class="scroll"><table class="tbl" id="dispTable" style="min-width:560px"><colgroup><col style="width:22%"><col><col></colgroup></table></div>
-  <div class="rec"><b>제안(안)</b><span><b>거점 매장</b> = 별도 체험존 (출시~5월 집중, 3장면 연출)</span><span><b>일반 매장</b> = 생활가전 매대 끝 + 3장면 영상·POP</span><span class="chk">매장별 면적 확인필요</span></div>
-</section>
-
-<section class="page" id="p-promo" data-t="판촉·디지털·CRM">
-  <div class="ph"><span class="no">판촉 · 디지털 · CRM</span><h2>임직원 → 일반고객 사전판매, 디지털·CRM은 LG.com으로 모은다</h2><p class="lead"><b>사전 리뷰 30~50건으로 출시일을 연다.</b> 인스타·유튜브로 알리고, 네이버 검색과 회원 CRM으로 LG.com·베스트샵에 모은다.</p></div>
-  <h3>판매 · 리뷰 실행</h3>
-  <div class="grid" id="promo"></div>
-  <h3 class="sec">디지털 마케팅 흐름</h3>
-  <div class="fl" id="funnel"></div>
-  <div class="grid sec" id="digi"></div>
-  <h3 class="sec">CRM <span class="fine">LG.com 회원 · LG 베스트샵 회원 대상 · 광고성 정보는 수신 동의 회원에게만, ‘(광고)’ 표기</span></h3>
-  <div class="scroll"><table class="tbl" id="crmTable" style="min-width:820px"><colgroup><col style="width:130px"><col style="width:24%"><col><col style="width:17%"><col style="width:13%"></colgroup></table></div>
-  <p class="fine" style="margin-top:10px">인플루언서·블로그는 ‘유료광고·협찬’, 임직원 리뷰는 ‘임직원 구매’ 표기 필수(추천·보증 심사지침). 공동구매도 LG.com 전용 링크로만 진행해 판매가를 통일한다.</p>
-</section>
-
-<section class="page" id="p-price" data-t="가격">
+<section class="page" id="p-price" data-t="가격" data-ch="경쟁 분석">
   <div class="ph"><span class="no">가격</span><h2>오픈마켓 제품은 몇 달 뒤 20~30만원대로 내려간다</h2><p class="lead"><b>베스트샵·LG.com 전용이면 이 하락을 피할 수 있다.</b> 가격 대신 키트로 가치를 준다.</p></div>
   <div class="two eq">
     <div class="figbox">
@@ -435,21 +372,7 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
   <div class="sm" id="smGrid"></div>
 </section>
 
-<section class="page" id="p-spec" data-t="제품·스펙">
-  <div class="ph"><span class="no">제품·스펙</span><h2>살균·소음을 공식 수치로 밝힌 경쟁은 거의 없다</h2><p class="lead"><b>살균 공식 표기 LG뿐 · 최저 소음 공식 LG 25dB, TF200 40dB뿐.</b> 신제품(안)은 냉온풍 + 펫 드라이 + 탁자 키트 외 <b>TBD</b>.</p></div>
-  <p class="hint"><i>브랜드명 누르면 강조</i>★ 최고값 · 괄호 = 출처 · <span class="unp">미공개</span> = 공식몰·다나와·주요 판매처 모두 수치 없음 (26.12.21 재확인)</p>
-  <div class="scroll"><table class="tbl colt" id="specTable" style="min-width:1060px"></table></div>
-</section>
-
-<section class="page" id="p-usp" data-t="USP·소구">
-  <div class="ph"><span class="no">USP·소구</span><h2>모두 ‘방향 바람’. ‘용도 확장’은 빈칸</h2></div>
-  <p class="hint"><i>브랜드명 누르면 강조</i>공식 페이지 노출 순 · <b>굵게</b> = 그 제품만의 강점</p>
-  <div class="scroll"><table class="tbl colt" id="uspTable" style="min-width:1060px"></table></div>
-  <h3 class="sec">소구 강조도 <span class="fine">● 핵심 ◐ 섹션 ○ 언급 · 경쟁 강도 = ◐ 이상 경쟁 수</span></h3>
-  <div class="scroll"><table class="tbl mx colt" id="mxTable" style="min-width:1060px"></table></div>
-</section>
-
-<section class="page" id="p-pdp" data-t="경쟁 PDP">
+<section class="page" id="p-pdp" data-t="PDP·채널" data-ch="경쟁 분석">
   <div class="ph"><span class="no">경쟁 PDP · 공식몰</span><h2>경쟁은 ‘리뷰·혜택’을 먼저, 우리는 ‘장면·숫자’를 먼저</h2><p class="lead"><b>공식몰 5곳을 위에서부터 읽었다.</b> 리뷰 수를 상단에 두고, 혜택 블록으로 전환을 만든다. 소음 수치를 밝힌 곳은 2곳뿐.</p></div>
   <div class="kpis" style="margin-bottom:12px">
     <div class="kpi"><b>4 / 5</b><span>리뷰 수 상단 노출</span></div>
@@ -461,28 +384,99 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
   <div class="scroll"><table class="tbl" id="pdpTable" style="min-width:1080px"><colgroup><col style="width:130px"><col style="width:17%"><col style="width:24%"><col style="width:15%"><col style="width:16%"><col></colgroup></table></div>
   <h3 class="sec"><span class="newt">신제품(안)</span>그래서 우리 PDP는</h3>
   <div class="pdp" id="pdpApply"></div>
-</section>
-
-<section class="page" id="p-target" data-t="타깃·페르소나">
-  <div class="ph"><span class="no">타깃·페르소나</span><h2>경쟁은 ‘여름 한 철’, 우리는 ‘1년 내내 + 목욕 후 + 평소엔 탁자’</h2></div>
-  <div class="scroll"><table class="tbl" id="tgTable" style="min-width:680px"><colgroup><col style="width:130px"><col><col><col></colgroup></table></div>
-  <h3 class="sec"><span class="newt">신제품(안)</span>조사용 페르소나 <span class="fine">가설</span></h3>
-  <div class="pers" id="perList"></div>
-</section>
-
-<section class="page" id="p-review" data-t="리뷰">
-  <div class="ph"><span class="no">리뷰</span><h2>칭찬은 ‘디자인·안전’, 불만은 ‘고단 소음·온풍’</h2></div>
-  <p class="hint"><i>제품명 누르면 강조</i><span class="cred h">높음</span> 100건+ <span class="cred m">보통</span> 30+ <span class="cred l">낮음</span></p>
-  <div class="scroll"><table class="tbl" id="rvTable" style="min-width:860px"><colgroup><col style="width:130px"><col style="width:120px"><col style="width:120px"><col><col><col style="width:18%"></colgroup></table></div>
-</section>
-
-<section class="page" id="p-ch" data-t="채널·판촉">
-  <div class="ph"><span class="no">채널·판촉</span><h2>경쟁은 오픈마켓·공구, 우리는 베스트샵·LG.com 전용</h2></div>
+  <div class="ph sub2"><span class="no">채널·판촉</span><h2>경쟁은 오픈마켓·공구, 우리는 베스트샵·LG.com 전용</h2></div>
   <div class="scroll"><table class="tbl" id="chTable" style="min-width:760px"><colgroup><col style="width:130px"><col><col><col></colgroup></table></div>
   <p class="fine" style="margin-top:10px">매장 실사: 진열 존(계절가전 vs 펫) · 옆 제품 · 시연 · POP 첫 문장 · 판매원 화법</p>
 </section>
 
-<section class="page" id="p-src" data-t="출처·점검">
+<section class="page" id="p-target" data-t="고객·리뷰" data-ch="경쟁 분석">
+  <div class="ph"><span class="no">타깃·페르소나</span><h2>경쟁은 ‘여름 한 철’, 우리는 ‘1년 내내 + 목욕 후 + 평소엔 탁자’</h2></div>
+  <div class="scroll"><table class="tbl" id="tgTable" style="min-width:680px"><colgroup><col style="width:130px"><col><col><col></colgroup></table></div>
+  <h3 class="sec"><span class="newt">신제품(안)</span>조사용 페르소나 <span class="fine">가설</span></h3>
+  <div class="pers" id="perList"></div>
+  <div class="ph sub2"><span class="no">리뷰</span><h2>칭찬은 ‘디자인·안전’, 불만은 ‘고단 소음·온풍’</h2></div>
+  <p class="hint"><i>제품명 누르면 강조</i><span class="cred h">높음</span> 100건+ <span class="cred m">보통</span> 30+ <span class="cred l">낮음</span></p>
+  <div class="scroll"><table class="tbl" id="rvTable" style="min-width:860px"><colgroup><col style="width:130px"><col style="width:120px"><col style="width:120px"><col><col><col style="width:18%"></colgroup></table></div>
+</section>
+
+<section class="page" id="p-act" data-t="SWOT·인사이트" data-ch="전략" data-nobrand>
+  <div class="ph"><span class="no">실행 인사이트</span><h2>SWOT → 제품 개선 → 마케팅 → PDP</h2></div>
+  <div class="swot" id="swot"></div>
+  <h3 class="sec">개선해야 할 제품 <span class="fine">경쟁 리뷰 불만 → 신제품(안) 사양</span></h3>
+  <div class="scroll"><table class="flow" id="impTable" style="min-width:600px"><colgroup><col style="width:24%"><col style="width:42%"><col></colgroup></table></div>
+  <h3 class="sec">마케팅</h3>
+  <div class="mk" id="mkList"></div>
+  <h3 class="sec">PDP 적용안 <span class="fine">위 → 아래 순서 · 카피(안) · 근거</span></h3>
+  <div class="pdp" id="pdpList"></div>
+  <details><summary>소비자 조사 가설 7개</summary><div class="scroll" style="margin-top:8px"><table id="hypoTable" style="min-width:560px"><colgroup><col style="width:20%"><col style="width:45%"><col></colgroup></table></div></details>
+</section>
+
+<section class="page" id="p-pet" data-t="차별화·USP 강화" data-ch="전략">
+  <div class="ph"><span class="no">신기능 · 차별화</span><h2>펫 드라이도, 탁자형도 경쟁 7종에는 없다</h2><p class="lead"><b>펫 건조엔 이미 46~76만원을 쓰고, 탁자형 가전은 ‘공기청정’에만 있었다.</b> 냉온풍 탁자형은 처음.</p></div>
+  <div class="kpis" style="margin-bottom:12px">
+    <div class="kpi"><b>455만</b><span>반려견 가구</span></div>
+    <div class="kpi"><b>46~76만</b><span>인기 펫드라이룸 (다나와)</span></div>
+    <div class="kpi"><b>19.9~54.9만</b><span>탁자형 가전 (이케아 ~ LG)</span></div>
+    <div class="kpi"><b class="r">0 / 7</b><span>경쟁 중 펫 드라이·탁자형</span></div>
+  </div>
+  <div class="two eq">
+    <div class="figbox">
+      <h3>① 펫 드라이 · 펫드라이룸 가격 vs 신제품(안)</h3>
+      <p class="fine">다나와 판매가(만원) · 괄호 = 리뷰 수 · 소음(dB) 공개 모델 없음</p>
+      <div class="chart" id="petChart"><svg role="img" aria-label="펫드라이룸 가격 막대 그래프"></svg><div class="tip"></div></div>
+    </div>
+    <div class="figbox">
+      <h3>② 탁자형 · 가구형 가전 선례</h3>
+      <p class="fine">공식 판매 페이지 · 보도자료 기준</p>
+      <div class="scroll" style="margin-top:8px;box-shadow:none"><table id="furnTable" style="min-width:440px"><colgroup><col style="width:30%"><col style="width:22%"><col></colgroup></table></div>
+      <h3 style="margin-top:12px">시사점</h3>
+      <ul class="d">
+        <li><b>탁자형은 ‘인테리어·공간’으로 팔린다</b> · 에어로퍼니처는 오늘의집·팝업으로 판매</li>
+        <li><b>상판 편의</b>(무선충전·무드등) = 꺼 둬도 매일 쓰는 이유</li>
+        <li><b>냉온풍 탁자형은 없다</b> → 첫 자리, LG는 이미 해 본 형태</li>
+      </ul>
+    </div>
+  </div>
+  <div class="grid sec">
+    <div class="card" data-g="shark dreame shinil"><h3>이미 보이는 신호</h3><ul class="d">
+      <li><b>샤크 TF200</b> 리뷰: 반려견에게 따로 쐼, 샤워 후 몸 말림</li>
+      <li><b>드리미</b> MF10, 더현대 펫페어에서 국내 첫 공개</li>
+      <li><b>신일</b> 상품명에 ‘반려동물’</li></ul></div>
+    <div class="card"><h3>키트 구성(안) <span class="tag">조사로 확정</span></h3><ul class="d">
+      <li><b>기본</b> 냉풍·온풍</li><li><b>펫 드라이 노즐</b> 근거리 집중</li><li><b>탁자 키트</b> 상판 결합, 사이드 테이블로</li><li>추가 키트는 조사 후 (가설)</li></ul></div>
+    <div class="card"><h3>리스크</h3><ul class="d">
+      <li>펫 안전·탁자 하중·발열부 접촉 안전 <span class="tbd">TBD</span></li><li>키트 교체 번거로움</li><li>펫 용도 표방 시 인증 <span class="chk">확인필요</span></li></ul></div>
+  </div>
+  <div class="ph sub2"><span class="no">USP 강화</span><h2>경쟁의 좋은 기능은 가져오고, 키트로 묶어 우리 것으로</h2></div>
+  <h3>경쟁 기능 → 신제품(안) 반영 아이디어 <span class="fine">사양은 TBD · 제품명 누르면 강조</span></h3>
+  <div class="scroll"><table class="tbl" id="borrowTable" style="min-width:760px"><colgroup><col style="width:150px"><col style="width:150px"><col><col style="width:130px"></colgroup></table></div>
+  <h3 class="sec">USP를 이렇게 높인다</h3>
+  <div class="ladder" id="uspLadder"></div>
+</section>
+
+<section class="page" id="p-mkt" data-t="4P·로드맵" data-ch="실행">
+  <div class="ph"><span class="no">4P · 로드맵</span><h2>베스트샵에서 보여 주고, LG.com에서 먼저 판다</h2><p class="lead"><b>전용 채널 = 오픈마켓 최저가 경쟁 없음.</b> 할인 대신 키트 혜택으로 가격을 지킨다.</p></div>
+  <div class="p4" id="p4"></div>
+  <h3 class="sec">출시 로드맵 <span class="fine">26.12 착수 · 27.4 1주 출시 · ✓ 진행됨 · 나머지 (안)</span></h3>
+  <div class="tl" id="timeline"></div>
+  <h3 class="sec">인스토어 전시 <span class="tag" style="background:var(--red);color:#fff">논의 필요</span> <span class="fine">별도 전시존 vs 생활가전 매대 근처</span></h3>
+  <div class="scroll"><table class="tbl" id="dispTable" style="min-width:560px"><colgroup><col style="width:22%"><col><col></colgroup></table></div>
+  <div class="rec"><b>제안(안)</b><span><b>거점 매장</b> = 별도 체험존 (출시~5월 집중, 3장면 연출)</span><span><b>일반 매장</b> = 생활가전 매대 끝 + 3장면 영상·POP</span><span class="chk">매장별 면적 확인필요</span></div>
+</section>
+
+<section class="page" id="p-promo" data-t="판촉·CRM" data-ch="실행">
+  <div class="ph"><span class="no">판촉 · 디지털 · CRM</span><h2>임직원 → 일반고객 사전판매, 디지털·CRM은 LG.com으로 모은다</h2><p class="lead"><b>사전 리뷰 30~50건으로 출시일을 연다.</b> 인스타·유튜브로 알리고, 네이버 검색과 회원 CRM으로 LG.com·베스트샵에 모은다.</p></div>
+  <h3>판매 · 리뷰 실행</h3>
+  <div class="grid" id="promo"></div>
+  <h3 class="sec">디지털 마케팅 흐름</h3>
+  <div class="fl" id="funnel"></div>
+  <div class="grid sec" id="digi"></div>
+  <h3 class="sec">CRM <span class="fine">LG.com 회원 · LG 베스트샵 회원 대상 · 광고성 정보는 수신 동의 회원에게만, ‘(광고)’ 표기</span></h3>
+  <div class="scroll"><table class="tbl" id="crmTable" style="min-width:820px"><colgroup><col style="width:130px"><col style="width:24%"><col><col style="width:17%"><col style="width:13%"></colgroup></table></div>
+  <p class="fine" style="margin-top:10px">인플루언서·블로그는 ‘유료광고·협찬’, 임직원 리뷰는 ‘임직원 구매’ 표기 필수(추천·보증 심사지침). 공동구매도 LG.com 전용 링크로만 진행해 판매가를 통일한다.</p>
+</section>
+
+<section class="page" id="p-src" data-t="출처" data-ch="부록" data-hide>
   <div class="ph"><span class="no">출처·점검</span><h2>출처와 팩트 점검</h2></div>
   <ul class="d" style="margin-bottom:14px">
     <li><b>정정</b> 다이슨 HF1 ‘100초에 1℃’ → 공식 ‘최소 3분에 1℃’ · 드리미 MF10 국내 출시 26.6 → 26.4.13</li>
@@ -540,6 +534,8 @@ const cg=(first,n,extra='')=>`<colgroup><col style="width:${first}px">${'<col>'.
 
 const PAGES=[...document.querySelectorAll('.page')];
 const ids=PAGES.map(p=>p.id.slice(2));
+const ALIAS={usp:'spec',uspup:'pet',ch:'pdp',review:'target'};
+const hashIdx=()=>{const k=location.hash.slice(1);return ids.indexOf(ALIAS[k]||k)};
 let brand='',cur=0;
 const bOf=id=>id==='new'||id==='nw'?'new':id==='hf1'?'dyson':P[id]?P[id].b:id;
 const act=id=>!brand||id==='new'||id==='nw'||bOf(id)===brand;
@@ -782,7 +778,7 @@ function setBrand(b){
 $('brands').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;setBrand(brand===c.dataset.b?'':c.dataset.b)});
 const nob=()=>PAGES[cur].hasAttribute('data-nobrand');
 $('main').addEventListener('click',e=>{const k=e.target.closest('[data-pick]');if(!k||e.target.closest('a')||nob())return;setBrand(brand===k.dataset.pick?'':k.dataset.pick)});
-$('toc').innerHTML='<span class="ind"></span>'+PAGES.map((p,i)=>`<button type="button" data-i="${i}"><span class="no">${String(i+1).padStart(2,'0')}</span>${p.dataset.t}</button>`).join('');
+{let n=0,lc='';$('toc').innerHTML='<span class="ind"></span>'+PAGES.map((p,i)=>{let s='';const c=p.dataset.ch;if(c!==lc&&i>0){s+=`<span class="chg">${c}</span>`}lc=c;if(p.hasAttribute('data-hide'))return s.replace(/class="chg">[^<]*/,'class="chg">')+`<button type="button" class="srcb" data-i="${i}">${p.dataset.t}</button>`;n++;return s+`<button type="button" data-i="${i}"><span class="no">${String(n).padStart(2,'0')}</span>${p.dataset.t}</button>`}).join('')}
 function moveInd(){const b=document.querySelector(`#toc button[data-i="${cur}"]`),ind=document.querySelector('#toc .ind');if(!b||!ind)return;ind.style.width=b.offsetWidth+'px';ind.style.height=b.offsetHeight+'px';ind.style.transform=`translate(${b.offsetLeft}px,${b.offsetTop}px)`}
 function go(i,push){
   const prev=cur;cur=Math.max(0,Math.min(PAGES.length-1,i));
@@ -802,7 +798,7 @@ $('toc').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go
 $('prevB').addEventListener('click',()=>go(cur-1,true));
 $('nextB').addEventListener('click',()=>go(cur+1,true));
 document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select,summary'))return;if(e.key==='ArrowRight')go(cur+1,true);if(e.key==='ArrowLeft')go(cur-1,true);if(e.key==='Escape')setBrand('')});
-addEventListener('hashchange',()=>{const i=ids.indexOf(location.hash.slice(1));if(i>=0&&i!==cur)go(i,false)});
+addEventListener('hashchange',()=>{const i=hashIdx();if(i>=0&&i!==cur)go(i,false)});
 const ro=new ResizeObserver(()=>{clearTimeout(window.__rt);window.__rt=setTimeout(()=>{drawAll();moveInd()},60)});ro.observe($('main'));document.querySelectorAll('.chart').forEach(c=>ro.observe(c));
 
 /* tap feedback: 모든 박스·표 행 클릭 효과 */
@@ -818,7 +814,7 @@ document.addEventListener('pointerdown',e=>{
   const bx=e.target.closest(RINGSEL);
   if(bx){const b=bx.closest('.figbox,.smc,.scroll')||bx;b.classList.remove('ring');void b.offsetWidth;b.classList.add('ring');setTimeout(()=>b.classList.remove('ring'),650)}
 },{passive:true});
-const st=ids.indexOf(location.hash.slice(1));document.fonts&&document.fonts.ready.then(moveInd);
+const st=hashIdx();document.fonts&&document.fonts.ready.then(moveInd);
 setBrand('');go(st>=0?st:0,false);
 }
 </script>
