@@ -116,6 +116,7 @@ td.nw,th.nw{background:var(--newbg)}
 tr.nw>*{background:var(--newbg)}
 .nwt{color:var(--red);font-weight:800}
 .chk{color:var(--red);font-weight:700;font-size:12px}
+.tbd{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--ink3);border:1px dashed var(--ink3);border-radius:4px;padding:0 6px}
 .na{color:var(--ink3)}
 .best{font-weight:700}
 .best::after{content:" ★";color:var(--red)}
@@ -295,7 +296,7 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
 </section>
 
 <section class="page" id="p-spec" data-t="제품·스펙">
-  <div class="ph"><span class="no">제품·스펙</span><h2>살균·소음을 공식 수치로 밝힌 경쟁은 거의 없다</h2><p class="lead"><b>살균 공식 표기 LG뿐 · 최저 소음 공식 LG 23dB, TF200 40dB뿐.</b> 신제품(안) 열은 목표 제안.</p></div>
+  <div class="ph"><span class="no">제품·스펙</span><h2>살균·소음을 공식 수치로 밝힌 경쟁은 거의 없다</h2><p class="lead"><b>살균 공식 표기 LG뿐 · 최저 소음 공식 LG 23dB, TF200 40dB뿐.</b> 신제품(안)은 냉온풍 + 펫 드라이 외 <b>TBD</b>.</p></div>
   <p class="hint"><i>브랜드명 누르면 강조</i>★ 최고값 · 괄호 = 출처</p>
   <div class="scroll"><table class="tbl colt" id="specTable" style="min-width:1060px"></table></div>
 </section>
@@ -332,7 +333,7 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
   <ul class="d" style="margin-bottom:14px">
     <li><b>정정</b> 다이슨 HF1 ‘100초에 1℃’ → 공식 ‘최소 3분에 1℃’ · 드리미 MF10 국내 출시 26.6 → 26.4.13</li>
     <li><b>확인필요</b> 신일 무게·소음·소비전력 · 다이슨 AM07·AM09 공식 소음 · AM07 소비전력(판매처 상충)</li>
-    <li><b>신제품(안)</b> 값은 경쟁 범위에서 뽑은 목표 제안이며 확정 사양이 아님</li>
+    <li><b>신제품(안)</b> 사양은 냉온풍 + 펫 드라이(토출구 교체) 외 모두 TBD</li>
   </ul>
   <ol class="src" id="srcList"></ol>
   <p class="fine" style="margin-top:12px">가격: 다나와 월별 최저가(2026-12-20 조회), 평균가 = 등록월~12월 평균 · 샤크 TH200은 해외 사양·리뷰 · 소구 강조도·페르소나는 정성 판단 · 제조사 수치는 자체 시험</p>
@@ -389,7 +390,7 @@ const act=id=>!brand||id==='new'||id==='nw'||bOf(id)===brand;
 $('brands').innerHTML='<button class="chip" data-b="" aria-pressed="true"><b>전체</b><small>기본 보기</small></button>'+BR.map(b=>`<button class="chip" data-b="${b.id}" aria-pressed="false" style="--cc:${bcol(b)}"><b>${b.p.map(id=>`<i style="--c:var(${P[id].c})"></i>`).join('')}${b.n}</b><small>${b.sub}</small></button>`).join('');
 
 /* 결론 방향 */
-const DIR=[['포지션','40~50만원 ‘용도 확장형’ 냉온풍기','HF1과 같은 값, 펫 드라이로 용도 +1'],['제품','토출구 교체 플랫폼 + 펫 드라이 노즐','저소음(25dB↓)·온도 상한을 숫자로 공개'],['시장 진입','펫 채널 선공개 → 가전 채널 확장','사전 체험으로 출시 전 리뷰 100건']];
+const DIR=[['포지션','40~50만원 ‘용도 확장형’ 냉온풍기','HF1과 같은 값, 펫 드라이로 용도 +1'],['제품','토출구 교체 플랫폼 + 펫 드라이 노즐','세부 사양 TBD · 확정 후 숫자로 공개'],['시장 진입','펫 채널 선공개 → 가전 채널 확장','사전 체험으로 출시 전 리뷰 100건']];
 $('dirList').innerHTML=DIR.map(d=>`<div><span>${d[0]}</span><b>${esc(d[1])}</b><p>${esc(d[2])}</p></div>`).join('');
 
 /* 실행 인사이트 */
@@ -398,11 +399,11 @@ const SW=[['s','S','강점',['<b>토출구 교체형 0 / 7</b>','냉풍·온풍�
 ['o','O','기회',['<b>반려가구 591만</b>','펫드라이룸 <b>46~76만원</b>에 팔림','경쟁 소음·살균 수치 <b>미공개</b>','펫페어·커뮤니티 채널']],
 ['t','T','위협',['<b>다이슨 HF1</b> 브랜드 + 40만원','출시 후 <b>실판매가 25~35% 하락</b>','샤크 TH200 국내 출시 가능성','드리미 펫 라인 확장']]];
 $('swot').innerHTML=SW.map(q=>`<div class="sq q${q[0]}"><div class="k"><i>${q[1]}</i>${q[2]}</div><ul>${q[3].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
-const IMP=[['고단 소음','단별 dB 공개, 최저 25dB↓, 펫 모드 저소음','AM07·TF200·MF10·신일 (쿠팡 67%)'],['온풍은 가까이서만','광역 토출구 + 펫 노즐 근거리 분리','TH200 약 1.5m'],['온풍 고장·AS','히터 부품 보증 연장','에어로타워 1점 리뷰'],['크고 무거움','6kg대 이하 + 손잡이','TH200 9.9kg · 에어로타워 11.1kg'],['약하면 약하고 세면 시끄럽다','저소음 구간 풍량 확보','신일 · MF10 수면모드'],['조작 번거로움','리모컨·앱 원터치 ‘펫 모드’','TH200 본체 스위치 · MF10 앱'],['털·먼지','물세척 털 필터','펫 가구 공통']];
+const IMP=[['고단 소음','저소음 설계, 단별 dB 공개 (목표 TBD)','AM07·TF200·MF10·신일 (쿠팡 67%)'],['온풍은 가까이서만','광역 토출구 + 펫 노즐 근거리 분리','TH200 약 1.5m'],['온풍 고장·AS','히터 부품 보증 연장','에어로타워 1점 리뷰'],['크고 무거움','경량·이동성 (목표 TBD)','TH200 9.9kg · 에어로타워 11.1kg'],['약하면 약하고 세면 시끄럽다','저소음 구간 풍량 확보','신일 · MF10 수면모드'],['조작 번거로움','리모컨·앱 원터치 ‘펫 모드’','TH200 본체 스위치 · MF10 앱'],['털·먼지','물세척 털 필터','펫 가구 공통']];
 $('impTable').insertAdjacentHTML('beforeend','<thead><tr><th>경쟁 불만</th><th><span class="nwt">신제품(안)</span> 개선</th><th>근거</th></tr></thead><tbody>'+IMP.map(r=>`<tr><th>${esc(r[0])}</th><td><span class="arr">→</span> ${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')+'</tbody>');
 const MK=[['메시지','냉온풍기 값에 펫 드라이어까지','날개 없음·방향 바람은 기본으로'],['가격','45만원 = HF1 + 용도 1','= 펫드라이룸 한 대 값'],['증거','시간·dB·온도를 숫자로','펫 드라이 실측 영상'],['채널','펫페어 → LG.com·베스트샵','펫 인플루언서 사전 체험'],['리뷰','출시 전 100건','신뢰도 ‘높음’ 기준선']];
 $('mkList').innerHTML=MK.map(m=>`<div><span>${m[0]}</span><b>${esc(m[1])}</b><p>${esc(m[2])}</p></div>`).join('');
-const PDP=[['히어로','여름엔 냉풍, 겨울엔 온풍, 목욕 후엔 펫 드라이','토출구 교체형 0 / 7'],['토출구 교체','노즐만 바꾸면 용도가 바뀝니다','TH200도 ‘변형’까지만'],['가격 비교','HF1 40만(2용도) · 신제품 45만(3용도)','드라이룸 46~76만'],['숫자 블록','단별 dB · 1℃ 상승 시간 · 온도 상한','공식 최저 소음 공개 2 / 7'],['펫 안전','과열·전도 차단, 온도 상한','펫 소음·온도 민감'],['위생','물세척 털 필터 (살균 검토)','살균 공식 표기 LG뿐'],['리뷰·체험','펫 인플루언서 사전 체험 후기','드리미 펫페어, 샤크 공동구매'],['FAQ','노즐 교체 · 소음 · 전기료','리뷰 불만 상위']];
+const PDP=[['히어로','여름엔 냉풍, 겨울엔 온풍, 목욕 후엔 펫 드라이','토출구 교체형 0 / 7'],['토출구 교체','노즐만 바꾸면 용도가 바뀝니다','TH200도 ‘변형’까지만'],['가격 비교','HF1 40만(2용도) · 신제품 45만(3용도)','드라이룸 46~76만'],['숫자 블록','단별 dB · 1℃ 상승 시간 · 온도 상한','공식 최저 소음 공개 2 / 7'],['펫 안전','안전 사양 (TBD)','펫 소음·온도 민감'],['위생','위생 사양 (TBD)','살균 공식 표기 LG뿐'],['리뷰·체험','펫 인플루언서 사전 체험 후기','드리미 펫페어, 샤크 공동구매'],['FAQ','노즐 교체 · 소음 · 전기료','리뷰 불만 상위']];
 $('pdpList').innerHTML=PDP.map(s=>`<div class="pb"><div><b>${esc(s[0])}</b><q>${esc(s[1])}</q><small>근거 · ${esc(s[2])}</small></div></div>`).join('');
 const HY=[['가격 수용','45만원 신제품을 HF1(40만)보다 고르나','선택형 조사'],['토출구 가치','노즐 교체는 번거로움인가 가치인가','교체 빈도, 별매 지불의향'],['노즐 우선순위','펫 드라이 다음 노즐은','MaxDiff'],['펫 드라이 현황','지금 무엇으로, 무엇이 불만인가','도구·시간·불만 순위'],['소음·온도 허용치','반려동물이 견디는 dB·온도','단계별 수용도 + 수의 자문'],['위생','살균이 구매 이유가 되나','살균 유무별 지불의향']];
 $('hypoTable').insertAdjacentHTML('beforeend','<thead><tr><th>주제</th><th>가설</th><th>측정</th></tr></thead><tbody>'+HY.map(h=>`<tr><th>${esc(h[0])}</th><td>${esc(h[1])}</td><td>${esc(h[2])}</td></tr>`).join('')+'</tbody>');
@@ -427,7 +428,7 @@ const SPEC=[
   ['구분',{new:'냉풍·온풍·펫 드라이'},id=>esc(P[id].type)],
   ['리뷰',{new:'목표 4.7+ · 100건+'},id=>`${RV[id].r.toFixed(1)} (${RV[id].n.toLocaleString()}건)`]]},
  {cat:'바람',rows:[
-  ['토출구 교체',{new:'<b>노즐 교체로 용도 전환</b>',lg:NA,am09:NA,am07:NA,th200:'변형 송풍구 (교체 아님)',tf200:NA,mf10:NA,shinil:NA}],
+  ['토출구 교체',{new:'<b>노즐 교체로 펫 드라이</b>',lg:NA,am09:NA,am07:NA,th200:'변형 송풍구 (교체 아님)',tf200:NA,mf10:NA,shinil:NA}],
   ['풍속 단계',{new:'조사 후 확정',lg:'선풍 11 / 온풍 10',am09:'10단',am07:'10단',th200:'10단',tf200:'10단',mf10:'10단',shinil:'<span class="best">32단</span>'}],
   ['방향 제어',{new:'광역 + 교체 노즐',lg:'좌우 140°',am09:'집중·분산',am07:'좌우 70°',th200:'듀얼 헤드 180°',tf200:'듀얼 헤드 180°·높이',mf10:'<span class="best">3D 270°</span>',shinil:'좌우 회전'}],
   ['도달 거리',{new:'10m+ (안)',lg:'10m+ (공식)',am09:CHK+' · 191 l/s',am07:CHK+' · 15배 증폭',th200:CHK+' · 온풍 1.5m (실측)',tf200:'<span class="best">20m (공식)</span>',mf10:'13m (공식)',shinil:CHK}]]},
@@ -447,7 +448,8 @@ const SPEC=[
   ['선풍 전력',{new:'–',lg:'<span class="best">40W (공식)</span>',am09:CHK,am07:CHK+' · 판매처 상충',th200:CHK,tf200:'90W (공식)',mf10:'55W (공식)',shinil:CHK}]]}
 ];
 let sh=cg(100,COLS.length)+'<thead>'+brh()+'<tr><th>항목</th>'+COLS.map(id=>`<th${dp(id)}${cls(id)}>${head(id)}</th>`).join('')+'</tr></thead><tbody>';
-SPEC.forEach(g=>{sh+=`<tr class="cat"><th>${g.cat}</th><th colspan="${COLS.length}"></th></tr>`;g.rows.forEach(r=>{sh+=`<tr><th>${r[0]}</th>${COLS.map(id=>`<td${dp(id)}${cls(id)}>${r[1][id]!==undefined?r[1][id]:r[2](id)}</td>`).join('')}</tr>`})});
+const KEEP=['구분','토출구 교체'],TBD='<span class="tbd">TBD</span>';
+SPEC.forEach(g=>{sh+=`<tr class="cat"><th>${g.cat}</th><th colspan="${COLS.length}"></th></tr>`;g.rows.forEach(r=>{sh+=`<tr><th>${r[0]}</th>${COLS.map(id=>`<td${dp(id)}${cls(id)}>${id==='new'&&!KEEP.includes(r[0])?TBD:r[1][id]!==undefined?r[1][id]:r[2](id)}</td>`).join('')}</tr>`})});
 $('specTable').innerHTML=sh+'</tbody>';
 
 /* 가격 sparks */
@@ -455,7 +457,7 @@ $('smGrid').innerHTML=ORDER.map(id=>{const p=P[id];const l=p.series[p.series.len
 
 /* USP */
 const USP={
- new:['**토출구만 바꾸면 펫 드라이어**','**냉풍·온풍·펫 드라이 한 대**','**온도 상한·단별 dB 공개**','물세척 털 필터','원터치 펫 모드'],
+ new:['**냉풍·온풍 + 펫 드라이 한 대**','**토출구만 바꾸면 펫 드라이어**','TBD','TBD','TBD'],
  lg:['**냉풍·온풍·청정 3-in-1**','17분에 5℃↑, 도달 10m+','**V필터 99.999%**','**UV-C 팬살균 99.99%**','**취침 23dB, 단별 소음**'],
  am09:['냉풍+온풍 사계절','**집중·분산 바람 전환**','자동 온도 0~37℃','전도 시 차단','**2.5kg 최경량**'],
  am07:['날개 없는 안전','**공기 15배 증폭**','좌우 70°, 나이트 모드','2.86kg 슬림',''],
@@ -464,7 +466,7 @@ const USP={
  mf10:['좌우 독립 듀얼 팬','**온도 따라 풍량 자동**','270° 입체 송풍','**앱 + 음성 제어**','별매 PM2.5 필터'],
  shinil:['날개 없는 저소음','**32단 풍속**','**16만원대 최저가**','반려동물·무드등','']
 };
-$('uspTable').innerHTML=cg(100,COLS.length)+'<thead>'+brh()+'<tr><th>순위</th>'+COLS.map(id=>`<th${dp(id)}${cls(id)}>${head(id)}</th>`).join('')+'</tr></thead><tbody>'+[0,1,2,3,4].map(i=>`<tr><th>${i+1}</th>${COLS.map(id=>`<td${dp(id)}${cls(id)}>${USP[id][i]?md(USP[id][i]):'<span class="na">–</span>'}</td>`).join('')}</tr>`).join('')+'</tbody>';
+$('uspTable').innerHTML=cg(100,COLS.length)+'<thead>'+brh()+'<tr><th>순위</th>'+COLS.map(id=>`<th${dp(id)}${cls(id)}>${head(id)}</th>`).join('')+'</tr></thead><tbody>'+[0,1,2,3,4].map(i=>`<tr><th>${i+1}</th>${COLS.map(id=>`<td${dp(id)}${cls(id)}>${USP[id][i]==='TBD'?'<span class="tbd">TBD</span>':USP[id][i]?md(USP[id][i]):'<span class="na">–</span>'}</td>`).join('')}</tr>`).join('')+'</tbody>';
 const MX=[['토출구 교체',{new:3,lg:0,am09:0,am07:0,th200:1,tf200:0,mf10:0,shinil:0}],['펫·건조',{new:3,lg:0,am09:0,am07:0,th200:0,tf200:0,mf10:0,shinil:1}],['사계절 (냉+온)',{new:3,lg:3,am09:3,am07:0,th200:3,tf200:0,mf10:0,shinil:0}],['소음 수치',{new:3,lg:2,am09:0,am07:1,th200:0,tf200:1,mf10:1,shinil:2}],['살균·위생',{new:2,lg:3,am09:0,am07:1,th200:0,tf200:1,mf10:0,shinil:0}],['스마트·자동',{new:2,lg:1,am09:1,am07:0,th200:2,tf200:0,mf10:3,shinil:0}],['방향 바람',{new:1,lg:1,am09:3,am07:1,th200:3,tf200:3,mf10:3,shinil:0}],['날개 없음',{new:1,lg:1,am09:2,am07:3,th200:1,tf200:2,mf10:2,shinil:2}],['디자인',{new:2,lg:2,am09:2,am07:3,th200:2,tf200:3,mf10:2,shinil:1}],['공기청정',{new:0,lg:3,am09:0,am07:0,th200:0,tf200:0,mf10:1,shinil:0}],['가성비',{new:1,lg:0,am09:0,am07:0,th200:0,tf200:0,mf10:0,shinil:3}]];
 const dot=(v,n)=>{const k=n?'n':'l';return v===3?`<span class="dot ${k}3" title="핵심"></span>`:v===2?`<span class="dot ${k}2" title="섹션"></span>`:v===1?`<span class="dot ${k}1" title="언급"></span>`:'<span class="na">–</span>'};
 $('mxTable').innerHTML=cg(100,COLS.length,'<col style="width:90px">')+'<thead>'+brh('<th></th>')+'<tr><th>소구 주제</th>'+COLS.map(id=>`<th${dp(id)}${cls(id)}>${head(id)}</th>`).join('')+'<th>경쟁 강도</th></tr></thead><tbody>'+MX.map(r=>{const c=ORDER.filter(id=>id!=='lg'&&r[1][id]>=2).length;const sat=c>=3?`<span class="sat p">포화 ${c}</span>`:c===2?'<span class="sat c">경쟁 2</span>':`<span class="sat s">공백 ${c}</span>`;return `<tr><th>${r[0]}</th>${COLS.map(id=>`<td${dp(id)}${cls(id)}>${dot(r[1][id],id==='new')}</td>`).join('')}<td>${sat}</td></tr>`}).join('')+'</tbody>';
