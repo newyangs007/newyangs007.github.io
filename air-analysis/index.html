@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>사계절 에어가전 경쟁 분석 · 신제품(안) 방향 제안</title>
-<meta name="claude:search" content="40~50만원 토출구 교체형 사계절 냉온풍기(펫 드라이) 신제품(안)을 위한 경쟁 분석과 방향 제안. CEO·실장·실무자 보고용. 다이슨, 샤크, 드리미, 신일, LG 에어로타워의 포지셔닝, 스펙, 가격, USP, 타깃, 리뷰, 채널 비교와 SWOT, 제품 개선, 마케팅, PDP 실행안. 브랜드를 누르면 전 페이지에서 해당 브랜드가 강조된다.">
+<meta name="claude:search" content="40~50만원 키트 교체형 사계절 냉온풍기(펫 드라이·탁자, 2027년 4월 LG 베스트샵·LG.com 전용 출시) 신제품(안)을 위한 경쟁 분석과 방향 제안. CEO·실장·실무자 보고용. 다이슨, 샤크, 드리미, 신일, LG 에어로타워의 포지셔닝, 스펙, 가격, USP, 타깃, 리뷰, 채널 비교와 SWOT, 제품 개선, USP 강화, 4P·사전예약·공동구매·인플루언서·리뷰 마케팅, PDP 실행안. 브랜드를 누르면 전 페이지에서 해당 브랜드가 강조된다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
@@ -161,6 +161,37 @@ body.sel .smc.act,body.sel .card.act{box-shadow:0 0 0 2px var(--c),var(--sh)}
 .sbar{height:7px;border-radius:4px;background:var(--line);margin-top:6px;max-width:110px;overflow:hidden}
 .sbar i{display:block;height:100%;background:var(--slate)}
 .pos{color:var(--ok);font-weight:700}.neg{color:var(--bad);font-weight:700}
+/* v7 */
+.two.eq{align-items:stretch}
+.ladder{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px;counter-reset:u}
+.ld{border:1px solid var(--line);border-radius:14px;background:var(--bg);box-shadow:var(--sh);padding:11px 13px;display:grid;gap:6px;align-content:start;position:relative}
+.ld::before{counter-increment:u;content:"USP " counter(u);font-size:11.5px;font-weight:800;color:var(--red);letter-spacing:.05em}
+.ld:first-child{border:2px solid var(--red);background:var(--newbg)}
+.ld>b{font-size:16.5px;line-height:1.3}
+.ld .now{font-size:12.5px;color:var(--ink3);border-left:3px solid var(--line);padding-left:8px}
+.ld ul{margin:0;padding-left:16px;display:grid;gap:2px;font-size:13.5px;color:var(--ink2)}
+.p4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px}
+.p4>div{border:1px solid var(--line);border-radius:14px;padding:11px 13px;background:var(--bg);box-shadow:var(--sh)}
+.p4 .k{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.p4 .k i{font-style:normal;font-family:var(--disp);font-weight:700;font-size:19px;width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:var(--ink);color:var(--bg)}
+.p4 .k b{font-size:14.5px}.p4 .k span{font-size:12px;color:var(--ink3)}
+.p4 ul{margin:0;padding-left:16px;display:grid;gap:3px;font-size:13.5px;color:var(--ink2)}.p4 ul b{color:var(--ink)}
+.tl{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;border-top:3px solid var(--line);margin-top:14px}
+.tl>div{position:relative;padding:14px 8px 0 0}
+.tl>div::before{content:"";position:absolute;top:-9px;left:0;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ink3)}
+.tl>div.on::before{background:var(--red);border-color:var(--red);box-shadow:0 0 0 5px color-mix(in srgb,var(--red) 20%,transparent)}
+.tl small{display:block;font-size:12px;font-weight:800;color:var(--ink3)}
+.tl .on small{color:var(--red)}
+.tl b{display:block;font-size:14px;margin:1px 0 3px}
+.tl ul{margin:0;padding-left:14px;font-size:12.5px;color:var(--ink2);display:grid;gap:2px}
+@media(max-width:900px){.tl{grid-template-columns:minmax(0,1fr);border-top:0;border-left:3px solid var(--line);margin-left:6px}.tl>div{padding:0 0 12px 18px}.tl>div::before{top:2px;left:-9px}}
+.pc{border:1px solid var(--line);border-radius:14px;padding:11px 13px;background:var(--bg);box-shadow:var(--sh)}
+.pc h3{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.pc .kp{margin-top:8px;font-size:12.5px;font-weight:700;color:var(--red);border-top:1px dashed var(--line);padding-top:6px}
+#furnTable td,#furnTable th{font-size:13px}
+#promo{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.mo{display:none}
+@media(max-width:600px){#furnTable{min-width:0!important}#borrowTable{min-width:0!important;table-layout:auto}#borrowTable col{width:auto!important}#borrowTable .c2{display:none}.mo{display:block;margin-top:2px}}
 /* act */
 .swot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media(max-width:640px){.swot{grid-template-columns:minmax(0,1fr)}}
@@ -205,7 +236,7 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
 <body>
 <header class="top">
   <div class="w">
-    <div class="hrow"><span class="tab">경쟁 분석</span><span class="hname">사계절 에어가전 · 신제품(안) 방향 제안</span><span class="purpose">40~50만원 토출구 교체형 냉온풍기 · 에어로타워 기준 · 2026.12.20</span></div>
+    <div class="hrow"><span class="tab">경쟁 분석</span><span class="hname">사계절 에어가전 · 신제품(안) 방향 제안</span><span class="purpose">40~50만원 키트 교체형 냉온풍기 (펫 드라이 · 탁자) · 2027.4 출시 · 2026.12.20</span></div>
     <nav class="toc" id="toc" aria-label="페이지"></nav>
     <div class="brandrow" id="brands" role="group" aria-label="브랜드 강조"></div>
   </div>
@@ -215,20 +246,20 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
 
 <section class="page" id="p-concl" data-t="결론·방향">
   <div class="hero">
-    <div class="k">결론 · CEO / 실장 / 실무 공통</div>
-    <h1>다이슨 HF1과 같은 값에, ‘펫 드라이’ 용도 하나 더</h1>
-    <p>40~50만원 냉온풍기 시장에 토출구 교체형은 없다. 우리가 첫 번째가 된다.</p>
+    <div class="k">결론 · CEO / 실장 / 실무 공통 · 2027년 4월 1주 출시</div>
+    <h1>냉온풍기 + 펫 드라이 + 탁자, 키트 하나로 바꾼다</h1>
+    <p>경쟁 7종 중 키트 교체·탁자형은 없다. 다이슨 HF1과 같은 가격대에서 용도 둘을 더한다.</p>
     <div class="hk">
-      <div><b class="r">0 / 7</b><span>토출구 교체형 경쟁 제품</span></div>
+      <div><b class="r">0 / 7</b><span>키트 교체 · 탁자형 경쟁 제품</span></div>
       <div><b>591만</b><span>반려가구 · 전체의 26.7%</span></div>
-      <div><b>46~76만</b><span>다나와 인기 펫드라이룸 가격</span></div>
+      <div><b>27.4 1주</b><span>LG 베스트샵 · LG.com 전용 출시</span></div>
     </div>
   </div>
   <div class="dir" id="dirList"></div>
-  <div class="ask"><b>의사결정 요청(안)</b><span>목표가 45만원</span><span>펫 드라이 노즐 기본 동봉</span><span>펫 채널 선공개</span></div>
+  <div class="ask"><b>의사결정 요청(안)</b><span>판매가 확정 (40~50만원대)</span><span>기본 동봉 키트: 펫 노즐 · 탁자 상판</span><span>사전예약 혜택</span></div>
   <div class="figbox sec">
     <h3>포지셔닝 4분면 · 신제품(안)은 ‘합리적 다용도’의 맨 위</h3>
-    <p class="fine">가로 다나와 최저가(만원) · 세로 용도 수(냉풍·온풍·청정·건조) · 붉은 띠 = 목표가 · 점을 누르면 브랜드 강조</p>
+    <p class="fine">가로 다나와 최저가(만원) · 세로 용도 수(냉풍·온풍·청정·건조·탁자) · 붉은 띠 = 목표가 · 점을 누르면 브랜드 강조</p>
     <div class="chart" id="posChart"><svg role="img" aria-label="가격 대비 용도 수 4분면"></svg><div class="tip"></div></div>
   </div>
 </section>
@@ -242,46 +273,74 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
   <div class="mk" id="mkList"></div>
   <h3 class="sec">PDP 적용안 <span class="fine">위 → 아래 순서 · 카피(안) · 근거</span></h3>
   <div class="pdp" id="pdpList"></div>
-  <details><summary>소비자 조사 가설 6개</summary><div class="scroll" style="margin-top:8px"><table id="hypoTable" style="min-width:560px"><colgroup><col style="width:20%"><col style="width:45%"><col></colgroup></table></div></details>
+  <details><summary>소비자 조사 가설 7개</summary><div class="scroll" style="margin-top:8px"><table id="hypoTable" style="min-width:560px"><colgroup><col style="width:20%"><col style="width:45%"><col></colgroup></table></div></details>
 </section>
 
-<section class="page" id="p-pet" data-t="신기능·펫">
-  <div class="ph"><span class="no">신기능 · 펫 드라이</span><h2>펫 건조에 이미 46~76만원을 쓴다</h2><p class="lead"><b>소음(dB)을 밝힌 펫드라이룸은 없다.</b> 숫자로 이기는 자리.</p></div>
+<section class="page" id="p-pet" data-t="신기능·차별화">
+  <div class="ph"><span class="no">신기능 · 차별화</span><h2>펫 드라이도, 탁자형도 경쟁 7종에는 없다</h2><p class="lead"><b>펫 건조엔 이미 46~76만원을 쓰고, 탁자형 가전은 ‘공기청정’에만 있었다.</b> 냉온풍 탁자형은 처음.</p></div>
   <div class="kpis" style="margin-bottom:12px">
     <div class="kpi"><b>455만</b><span>반려견 가구</span></div>
-    <div class="kpi"><b>51.7%</b><span>반려가구 수도권 비중</span></div>
-    <div class="kpi"><b>960~1,200W</b><span>펫드라이룸 소비전력</span></div>
-    <div class="kpi"><b class="r">0 / 7</b><span>토출구 교체형</span></div>
+    <div class="kpi"><b>46~76만</b><span>인기 펫드라이룸 (다나와)</span></div>
+    <div class="kpi"><b>19.9~54.9만</b><span>탁자형 가전 (이케아 ~ LG)</span></div>
+    <div class="kpi"><b class="r">0 / 7</b><span>경쟁 중 펫 드라이·탁자형</span></div>
   </div>
-  <div class="two">
+  <div class="two eq">
     <div class="figbox">
-      <h3>펫드라이룸 가격 vs 신제품(안)</h3>
-      <p class="fine">다나와 판매가(만원) · 괄호 = 리뷰 수</p>
+      <h3>① 펫 드라이 · 펫드라이룸 가격 vs 신제품(안)</h3>
+      <p class="fine">다나와 판매가(만원) · 괄호 = 리뷰 수 · 소음(dB) 공개 모델 없음</p>
       <div class="chart" id="petChart"><svg role="img" aria-label="펫드라이룸 가격 막대 그래프"></svg><div class="tip"></div></div>
     </div>
-    <div class="grid" style="grid-template-columns:minmax(0,1fr)">
-      <div class="card" data-g="shark dreame shinil"><h3>이미 보이는 신호</h3><ul class="d">
-        <li><b>샤크 TF200</b> 리뷰: 반려견에게 따로 쐼, 샤워 후 몸 말림</li>
-        <li><b>드리미</b> MF10, 더현대 펫페어에서 국내 첫 공개</li>
-        <li><b>신일</b> 상품명에 ‘반려동물’</li></ul></div>
-      <div class="card"><h3>토출구 후보 <span class="tag">조사로 확정</span></h3><ul class="d">
-        <li><b>기본</b> 냉풍·온풍 광역</li><li><b>펫 드라이</b> 근거리·온도 상한·저소음</li><li>집중 온풍, 의류·신발 건조 (가설)</li></ul></div>
-      <div class="card"><h3>리스크</h3><ul class="d">
-        <li>온도 상한·과열·전도 차단</li><li>털 유입 → 세척 필터</li><li>펫 용도 인증 <span class="chk">확인필요</span></li></ul></div>
+    <div class="figbox">
+      <h3>② 탁자형 · 가구형 가전 선례</h3>
+      <p class="fine">공식 판매 페이지 · 보도자료 기준</p>
+      <div class="scroll" style="margin-top:8px;box-shadow:none"><table id="furnTable" style="min-width:440px"><colgroup><col style="width:30%"><col style="width:22%"><col></colgroup></table></div>
+      <h3 style="margin-top:12px">시사점</h3>
+      <ul class="d">
+        <li><b>탁자형은 ‘인테리어·공간’으로 팔린다</b> · 에어로퍼니처는 오늘의집·팝업으로 판매</li>
+        <li><b>상판 편의</b>(무선충전·무드등) = 꺼 둬도 매일 쓰는 이유</li>
+        <li><b>냉온풍 탁자형은 없다</b> → 첫 자리, LG는 이미 해 본 형태</li>
+      </ul>
     </div>
   </div>
+  <div class="grid sec">
+    <div class="card" data-g="shark dreame shinil"><h3>이미 보이는 신호</h3><ul class="d">
+      <li><b>샤크 TF200</b> 리뷰: 반려견에게 따로 쐼, 샤워 후 몸 말림</li>
+      <li><b>드리미</b> MF10, 더현대 펫페어에서 국내 첫 공개</li>
+      <li><b>신일</b> 상품명에 ‘반려동물’</li></ul></div>
+    <div class="card"><h3>키트 구성(안) <span class="tag">조사로 확정</span></h3><ul class="d">
+      <li><b>기본</b> 냉풍·온풍</li><li><b>펫 드라이 노즐</b> 근거리 집중</li><li><b>탁자 키트</b> 상판 결합, 사이드 테이블로</li><li>추가 키트는 조사 후 (가설)</li></ul></div>
+    <div class="card"><h3>리스크</h3><ul class="d">
+      <li>펫 안전·탁자 하중·발열부 접촉 안전 <span class="tbd">TBD</span></li><li>키트 교체 번거로움</li><li>펫 용도 표방 시 인증 <span class="chk">확인필요</span></li></ul></div>
+  </div>
+</section>
+
+<section class="page" id="p-uspup" data-t="USP 강화">
+  <div class="ph"><span class="no">USP 강화</span><h2>경쟁의 좋은 기능은 가져오고, 키트로 묶어 우리 것으로</h2></div>
+  <h3>경쟁 기능 → 신제품(안) 반영 아이디어 <span class="fine">사양은 TBD · 제품명 누르면 강조</span></h3>
+  <div class="scroll"><table class="tbl" id="borrowTable" style="min-width:760px"><colgroup><col style="width:150px"><col style="width:150px"><col><col style="width:130px"></colgroup></table></div>
+  <h3 class="sec">USP를 이렇게 높인다</h3>
+  <div class="ladder" id="uspLadder"></div>
+</section>
+
+<section class="page" id="p-mkt" data-t="4P·마케팅">
+  <div class="ph"><span class="no">4P · 마케팅 실행</span><h2>베스트샵에서 보여 주고, LG.com에서 먼저 판다</h2><p class="lead"><b>전용 채널 = 오픈마켓 최저가 경쟁 없음.</b> 할인 대신 키트 혜택으로 가격을 지킨다.</p></div>
+  <div class="p4" id="p4"></div>
+  <h3 class="sec">출시 로드맵 <span class="fine">2027년 · 4월 1주 출시 기준 · 일정·수치는 (안)</span></h3>
+  <div class="tl" id="timeline"></div>
+  <div class="grid sec" id="promo"></div>
+  <p class="fine" style="margin-top:10px">인플루언서 콘텐츠는 ‘유료광고·협찬’ 표기 필수(표시광고법 추천·보증 심사지침). 공동구매도 LG.com 전용 링크로만 진행해 판매가를 통일한다.</p>
 </section>
 
 <section class="page" id="p-price" data-t="가격">
-  <div class="ph"><span class="no">가격</span><h2>40~50만원은 정가일 뿐, 몇 달 뒤 20~30만원대</h2><p class="lead"><b>45만원 방어 = 용도 +1 + 노즐 번들.</b> 경쟁 저점은 5월·10~11월.</p></div>
-  <div class="two">
+  <div class="ph"><span class="no">가격</span><h2>오픈마켓 제품은 몇 달 뒤 20~30만원대로 내려간다</h2><p class="lead"><b>베스트샵·LG.com 전용이면 이 하락을 피할 수 있다.</b> 가격 대신 키트로 가치를 준다.</p></div>
+  <div class="two eq">
     <div class="figbox">
       <h3>기준가 → 현재 최저가</h3>
       <p class="fine">○ 정가·표시가·고점 ● 다나와 현재 최저가 · 붉은 띠 = 목표가</p>
       <div class="chart" id="bandChart"><svg role="img" aria-label="제품별 기준가와 현재 최저가"></svg><div class="tip"></div></div>
     </div>
-    <div>
-      <div class="card" data-g="dyson" style="margin-bottom:12px">
+    <div class="figbox" style="display:flex;flex-direction:column;gap:12px">
+      <div data-g="dyson">
         <h3><span class="sw" style="--c:var(--ink3)"></span>벤치마크 · 다이슨 HF1</h3>
         <div class="kpis">
           <div class="kpi"><b>40만</b><span>SSG · 다나와 38.9만~</span></div>
@@ -289,14 +348,31 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
           <div class="kpi"><b>26dB</b><span>공식 취침 (실측 29)</span></div>
         </div>
       </div>
-      <h3>월별 다나와 최저가 (2026, 만원)</h3>
-      <div class="sm" id="smGrid"></div>
+      <div style="border-top:1px solid var(--line);padding-top:10px">
+        <h3>가격 운영(안)</h3>
+        <ul class="d">
+          <li><b>정가 유지</b> · 할인 대신 키트·포인트 혜택</li>
+          <li><b>경쟁 저점</b> 5월·10~11월 → 이때 키트 번들</li>
+          <li><b>비교 화법</b> HF1과 같은 가격대, 용도 +2</li>
+          <li><b>판매가</b> 40~50만원대 <span class="tbd">TBD</span></li>
+        </ul>
+      </div>
+      <div style="border-top:1px solid var(--line);padding-top:10px">
+        <h3>정가·고점 대비 현재 하락폭</h3>
+        <div class="kpis">
+          <div class="kpi" data-p="mf10" style="--c:var(--c3)"><b>−31%</b><span>드리미 MF10 · 정가 39.9</span></div>
+          <div class="kpi" data-p="hf1" style="--c:var(--ink3)"><b>−22%</b><span>다이슨 HF1 · 최고가 50.0</span></div>
+          <div class="kpi" data-p="tf200" style="--c:var(--c4)"><b>−15%</b><span>샤크 TF200 · 정가 39.99</span></div>
+        </div>
+      </div>
     </div>
   </div>
+  <h3 class="sec">월별 다나와 최저가 (2026, 만원)</h3>
+  <div class="sm" id="smGrid"></div>
 </section>
 
 <section class="page" id="p-spec" data-t="제품·스펙">
-  <div class="ph"><span class="no">제품·스펙</span><h2>살균·소음을 공식 수치로 밝힌 경쟁은 거의 없다</h2><p class="lead"><b>살균 공식 표기 LG뿐 · 최저 소음 공식 LG 23dB, TF200 40dB뿐.</b> 신제품(안)은 냉온풍 + 펫 드라이 외 <b>TBD</b>.</p></div>
+  <div class="ph"><span class="no">제품·스펙</span><h2>살균·소음을 공식 수치로 밝힌 경쟁은 거의 없다</h2><p class="lead"><b>살균 공식 표기 LG뿐 · 최저 소음 공식 LG 23dB, TF200 40dB뿐.</b> 신제품(안)은 냉온풍 + 펫 드라이 + 탁자 키트 외 <b>TBD</b>.</p></div>
   <p class="hint"><i>브랜드명 누르면 강조</i>★ 최고값 · 괄호 = 출처</p>
   <div class="scroll"><table class="tbl colt" id="specTable" style="min-width:1060px"></table></div>
 </section>
@@ -310,7 +386,7 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
 </section>
 
 <section class="page" id="p-target" data-t="타깃·페르소나">
-  <div class="ph"><span class="no">타깃·페르소나</span><h2>경쟁은 ‘여름 한 철’, 우리는 ‘1년 내내 + 목욕 후’</h2></div>
+  <div class="ph"><span class="no">타깃·페르소나</span><h2>경쟁은 ‘여름 한 철’, 우리는 ‘1년 내내 + 목욕 후 + 평소엔 탁자’</h2></div>
   <div class="scroll"><table class="tbl" id="tgTable" style="min-width:680px"><colgroup><col style="width:130px"><col><col><col></colgroup></table></div>
   <h3 class="sec"><span class="newt">신제품(안)</span>조사용 페르소나 <span class="fine">가설</span></h3>
   <div class="pers" id="perList"></div>
@@ -323,7 +399,7 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
 </section>
 
 <section class="page" id="p-ch" data-t="채널·판촉">
-  <div class="ph"><span class="no">채널·판촉</span><h2>신규 브랜드는 공동구매·펫페어로 먼저 수요를 만든다</h2></div>
+  <div class="ph"><span class="no">채널·판촉</span><h2>경쟁은 오픈마켓·공구, 우리는 베스트샵·LG.com 전용</h2></div>
   <div class="scroll"><table class="tbl" id="chTable" style="min-width:760px"><colgroup><col style="width:130px"><col><col><col></colgroup></table></div>
   <p class="fine" style="margin-top:10px">매장 실사: 진열 존(계절가전 vs 펫) · 옆 제품 · 시연 · POP 첫 문장 · 판매원 화법</p>
 </section>
@@ -333,7 +409,7 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
   <ul class="d" style="margin-bottom:14px">
     <li><b>정정</b> 다이슨 HF1 ‘100초에 1℃’ → 공식 ‘최소 3분에 1℃’ · 드리미 MF10 국내 출시 26.6 → 26.4.13</li>
     <li><b>확인필요</b> 신일 무게·소음·소비전력 · 다이슨 AM07·AM09 공식 소음 · AM07 소비전력(판매처 상충)</li>
-    <li><b>신제품(안)</b> 사양은 냉온풍 + 펫 드라이(토출구 교체) 외 모두 TBD</li>
+    <li><b>신제품(안)</b> 사양은 냉온풍 + 펫 드라이 + 탁자 키트 외 모두 TBD · 일정·혜택·KPI는 (안)</li>
   </ul>
   <ol class="src" id="srcList"></ol>
   <p class="fine" style="margin-top:12px">가격: 다나와 월별 최저가(2026-12-20 조회), 평균가 = 등록월~12월 평균 · 샤크 TH200은 해외 사양·리뷰 · 소구 강조도·페르소나는 정성 판단 · 제조사 수치는 자체 시험</p>
@@ -390,22 +466,22 @@ const act=id=>!brand||id==='new'||id==='nw'||bOf(id)===brand;
 $('brands').innerHTML='<button class="chip" data-b="" aria-pressed="true"><b>전체</b><small>기본 보기</small></button>'+BR.map(b=>`<button class="chip" data-b="${b.id}" aria-pressed="false" style="--cc:${bcol(b)}"><b>${b.p.map(id=>`<i style="--c:var(${P[id].c})"></i>`).join('')}${b.n}</b><small>${b.sub}</small></button>`).join('');
 
 /* 결론 방향 */
-const DIR=[['포지션','40~50만원 ‘용도 확장형’ 냉온풍기','HF1과 같은 값, 펫 드라이로 용도 +1'],['제품','토출구 교체 플랫폼 + 펫 드라이 노즐','세부 사양 TBD · 확정 후 숫자로 공개'],['시장 진입','펫 채널 선공개 → 가전 채널 확장','사전 체험으로 출시 전 리뷰 100건']];
+const DIR=[['포지션','40~50만원 ‘변신형’ 냉온풍기','HF1과 같은 가격대, 펫 드라이·탁자로 용도 +2'],['제품','키트 교체 플랫폼: 펫 드라이 · 탁자','세부 사양 TBD · 확정 후 숫자로 공개'],['시장 진입','베스트샵 체험 + LG.com 사전예약','27.4 1주 출시 · 전용 채널로 가격 방어']];
 $('dirList').innerHTML=DIR.map(d=>`<div><span>${d[0]}</span><b>${esc(d[1])}</b><p>${esc(d[2])}</p></div>`).join('');
 
 /* 실행 인사이트 */
-const SW=[['s','S','강점',['<b>토출구 교체형 0 / 7</b>','냉풍·온풍·펫 드라이 <b>한 대</b>','에어로타워 저소음·살균 기술','LG 브랜드·AS망']],
-['w','W','약점',['새 카테고리, <b>설명 비용</b>','노즐 교체 번거로움 우려','HF1(40만)보다 비쌀 수 있음','공기청정 없음']],
-['o','O','기회',['<b>반려가구 591만</b>','펫드라이룸 <b>46~76만원</b>에 팔림','경쟁 소음·살균 수치 <b>미공개</b>','펫페어·커뮤니티 채널']],
-['t','T','위협',['<b>다이슨 HF1</b> 브랜드 + 40만원','출시 후 <b>실판매가 25~35% 하락</b>','샤크 TH200 국내 출시 가능성','드리미 펫 라인 확장']]];
+const SW=[['s','S','강점',['<b>키트 교체·탁자형 0 / 7</b>','냉온풍 · 펫 드라이 · 탁자 <b>한 대</b>','에어로타워 저소음·살균, 에어로퍼니처 탁자형 경험','<b>베스트샵</b> 체험·설치·AS']],
+['w','W','약점',['새 카테고리, <b>설명 비용</b>','키트 교체 번거로움 우려','<b>전용 채널</b> → 오픈마켓·가격비교 노출 적음','공기청정 없음']],
+['o','O','기회',['<b>반려가구 591만</b> · 펫드라이룸 46~76만원','<b>4월 출시 = 봄 털갈이·펫페어 시즌</b>','경쟁 소음·살균 수치 <b>미공개</b>','전용 채널 → <b>가격 하락 방어</b>']],
+['t','T','위협',['<b>다이슨 HF1</b> 브랜드 + 40만원','경쟁가 <b>정가 대비 15~31% 하락</b> → 비교 압박','<b>온풍은 가을까지 체감 불가</b>','샤크 TH200 국내 출시 · 드리미 펫 라인']]];
 $('swot').innerHTML=SW.map(q=>`<div class="sq q${q[0]}"><div class="k"><i>${q[1]}</i>${q[2]}</div><ul>${q[3].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
-const IMP=[['고단 소음','저소음 설계, 단별 dB 공개 (목표 TBD)','AM07·TF200·MF10·신일 (쿠팡 67%)'],['온풍은 가까이서만','광역 토출구 + 펫 노즐 근거리 분리','TH200 약 1.5m'],['온풍 고장·AS','히터 부품 보증 연장','에어로타워 1점 리뷰'],['크고 무거움','경량·이동성 (목표 TBD)','TH200 9.9kg · 에어로타워 11.1kg'],['약하면 약하고 세면 시끄럽다','저소음 구간 풍량 확보','신일 · MF10 수면모드'],['조작 번거로움','리모컨·앱 원터치 ‘펫 모드’','TH200 본체 스위치 · MF10 앱'],['털·먼지','물세척 털 필터','펫 가구 공통']];
+const IMP=[['고단 소음','저소음 설계, 단별 dB 공개 (목표 TBD)','AM07·TF200·MF10·신일 (쿠팡 67%)'],['온풍은 가까이서만','광역 토출구 + 펫 노즐 근거리 분리','TH200 약 1.5m'],['온풍 고장·AS','히터 부품 보증 연장','에어로타워 1점 리뷰'],['크고 무거움','경량·이동성 (목표 TBD)','TH200 9.9kg · 에어로타워 11.1kg'],['약하면 약하고 세면 시끄럽다','저소음 구간 풍량 확보','신일 · MF10 수면모드'],['조작 번거로움','리모컨·앱 원터치 ‘펫 모드’','TH200 본체 스위치 · MF10 앱'],['털·먼지','물세척 털 필터','펫 가구 공통'],['안 쓸 때 자리 차지','탁자 키트로 평소엔 사이드 테이블','타워형 높이 1m 안팎 (에어로타워 1,120mm)']];
 $('impTable').insertAdjacentHTML('beforeend','<thead><tr><th>경쟁 불만</th><th><span class="nwt">신제품(안)</span> 개선</th><th>근거</th></tr></thead><tbody>'+IMP.map(r=>`<tr><th>${esc(r[0])}</th><td><span class="arr">→</span> ${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')+'</tbody>');
-const MK=[['메시지','냉온풍기 값에 펫 드라이어까지','날개 없음·방향 바람은 기본으로'],['가격','45만원 = HF1 + 용도 1','= 펫드라이룸 한 대 값'],['증거','시간·dB·온도를 숫자로','펫 드라이 실측 영상'],['채널','펫페어 → LG.com·베스트샵','펫 인플루언서 사전 체험'],['리뷰','출시 전 100건','신뢰도 ‘높음’ 기준선']];
+const MK=[['메시지','한 대로 셋: 냉온풍 · 펫 드라이 · 탁자','날개 없음·방향 바람은 기본'],['가격','40~50만원대 정가 유지 (TBD)','할인 대신 키트·포인트'],['증거','시간·dB·온도를 숫자로','3장면 실측 영상'],['채널','베스트샵 체험 → LG.com 구매','공구도 LG.com 전용 링크'],['리뷰','출시 당일 체험단 100건','신뢰도 ‘높음’ 기준선']];
 $('mkList').innerHTML=MK.map(m=>`<div><span>${m[0]}</span><b>${esc(m[1])}</b><p>${esc(m[2])}</p></div>`).join('');
-const PDP=[['히어로','여름엔 냉풍, 겨울엔 온풍, 목욕 후엔 펫 드라이','토출구 교체형 0 / 7'],['토출구 교체','노즐만 바꾸면 용도가 바뀝니다','TH200도 ‘변형’까지만'],['가격 비교','HF1 40만(2용도) · 신제품 45만(3용도)','드라이룸 46~76만'],['숫자 블록','단별 dB · 1℃ 상승 시간 · 온도 상한','공식 최저 소음 공개 2 / 7'],['펫 안전','안전 사양 (TBD)','펫 소음·온도 민감'],['위생','위생 사양 (TBD)','살균 공식 표기 LG뿐'],['리뷰·체험','펫 인플루언서 사전 체험 후기','드리미 펫페어, 샤크 공동구매'],['FAQ','노즐 교체 · 소음 · 전기료','리뷰 불만 상위']];
+const PDP=[['히어로','여름엔 냉풍, 겨울엔 온풍, 목욕 후엔 펫 드라이, 평소엔 탁자','키트 교체·탁자형 0 / 7'],['키트 변신','키트만 바꾸면 펫 드라이어로, 탁자로','TH200도 ‘변형 송풍구’까지만'],['탁자 장면','소파 옆 사이드 테이블로 1년 내내','에어로퍼니처·이케아 탁자형 선례'],['가격 비교','HF1 40만(2용도) · 신제품(4용도)','드라이룸 46~76만'],['숫자 블록','단별 dB · 1℃ 상승 시간 · 온도 상한','공식 최저 소음 공개 2 / 7'],['펫 안전','안전 사양 (TBD)','펫 소음·온도 민감'],['리뷰·체험','체험단 후기 + 베스트샵 시연 예약','출시 당일 100건 목표'],['FAQ','키트 교체 · 소음 · 탁자 하중 · 전기료','리뷰 불만 상위']];
 $('pdpList').innerHTML=PDP.map(s=>`<div class="pb"><div><b>${esc(s[0])}</b><q>${esc(s[1])}</q><small>근거 · ${esc(s[2])}</small></div></div>`).join('');
-const HY=[['가격 수용','45만원 신제품을 HF1(40만)보다 고르나','선택형 조사'],['토출구 가치','노즐 교체는 번거로움인가 가치인가','교체 빈도, 별매 지불의향'],['노즐 우선순위','펫 드라이 다음 노즐은','MaxDiff'],['펫 드라이 현황','지금 무엇으로, 무엇이 불만인가','도구·시간·불만 순위'],['소음·온도 허용치','반려동물이 견디는 dB·온도','단계별 수용도 + 수의 자문'],['위생','살균이 구매 이유가 되나','살균 유무별 지불의향']];
+const HY=[['가격 수용','40~50만원 신제품을 HF1(40만)보다 고르나','선택형 조사'],['탁자 가치','탁자 겸용이 구매 이유가 되나','유무별 지불의향 · 주거 면적'],['키트 가치','키트 교체는 번거로움인가 가치인가','교체 빈도, 별매 지불의향'],['키트 우선순위','펫 드라이·탁자 다음 키트는','MaxDiff'],['펫 드라이 현황','지금 무엇으로, 무엇이 불만인가','도구·시간·불만 순위'],['소음·온도 허용치','반려동물이 견디는 dB·온도','단계별 수용도 + 수의 자문'],['위생','살균이 구매 이유가 되나','살균 유무별 지불의향']];
 $('hypoTable').insertAdjacentHTML('beforeend','<thead><tr><th>주제</th><th>가설</th><th>측정</th></tr></thead><tbody>'+HY.map(h=>`<tr><th>${esc(h[0])}</th><td>${esc(h[1])}</td><td>${esc(h[2])}</td></tr>`).join('')+'</tbody>');
 
 /* 리뷰 데이터 */
@@ -425,10 +501,11 @@ const SPEC=[
   ['출시',{new:'2027 (안)'},id=>esc(P[id].launch)],
   ['평균가',{new:'<b>목표 40~50만</b>'},id=>`<b>${won(P[id].avg)}</b>`],
   ['현재 최저가',{new:'–'},id=>`${won(P[id].price)}${id==='th200'?' (해외)':''}`],
-  ['구분',{new:'냉풍·온풍·펫 드라이'},id=>esc(P[id].type)],
+  ['구분',{new:'냉풍·온풍·펫 드라이·탁자'},id=>esc(P[id].type)],
   ['리뷰',{new:'목표 4.7+ · 100건+'},id=>`${RV[id].r.toFixed(1)} (${RV[id].n.toLocaleString()}건)`]]},
  {cat:'바람',rows:[
-  ['토출구 교체',{new:'<b>노즐 교체로 펫 드라이</b>',lg:NA,am09:NA,am07:NA,th200:'변형 송풍구 (교체 아님)',tf200:NA,mf10:NA,shinil:NA}],
+  ['키트 교체',{new:'<b>펫 드라이 노즐 · 탁자 키트</b>',lg:NA,am09:NA,am07:NA,th200:'변형 송풍구 (교체 아님)',tf200:NA,mf10:NA,shinil:NA}],
+  ['탁자·가구형',{new:'<b>키트로 탁자 전환</b>',lg:NA,am09:NA,am07:NA,th200:NA,tf200:NA,mf10:NA,shinil:NA}],
   ['풍속 단계',{new:'조사 후 확정',lg:'선풍 11 / 온풍 10',am09:'10단',am07:'10단',th200:'10단',tf200:'10단',mf10:'10단',shinil:'<span class="best">32단</span>'}],
   ['방향 제어',{new:'광역 + 교체 노즐',lg:'좌우 140°',am09:'집중·분산',am07:'좌우 70°',th200:'듀얼 헤드 180°',tf200:'듀얼 헤드 180°·높이',mf10:'<span class="best">3D 270°</span>',shinil:'좌우 회전'}],
   ['도달 거리',{new:'10m+ (안)',lg:'10m+ (공식)',am09:CHK+' · 191 l/s',am07:CHK+' · 15배 증폭',th200:CHK+' · 온풍 1.5m (실측)',tf200:'<span class="best">20m (공식)</span>',mf10:'13m (공식)',shinil:CHK}]]},
@@ -448,7 +525,7 @@ const SPEC=[
   ['선풍 전력',{new:'–',lg:'<span class="best">40W (공식)</span>',am09:CHK,am07:CHK+' · 판매처 상충',th200:CHK,tf200:'90W (공식)',mf10:'55W (공식)',shinil:CHK}]]}
 ];
 let sh=cg(100,COLS.length)+'<thead>'+brh()+'<tr><th>항목</th>'+COLS.map(id=>`<th${dp(id)}${cls(id)}>${head(id)}</th>`).join('')+'</tr></thead><tbody>';
-const KEEP=['구분','토출구 교체'],TBD='<span class="tbd">TBD</span>';
+const KEEP=['구분','키트 교체','탁자·가구형'],TBD='<span class="tbd">TBD</span>';
 SPEC.forEach(g=>{sh+=`<tr class="cat"><th>${g.cat}</th><th colspan="${COLS.length}"></th></tr>`;g.rows.forEach(r=>{sh+=`<tr><th>${r[0]}</th>${COLS.map(id=>`<td${dp(id)}${cls(id)}>${id==='new'&&!KEEP.includes(r[0])?TBD:r[1][id]!==undefined?r[1][id]:r[2](id)}</td>`).join('')}</tr>`})});
 $('specTable').innerHTML=sh+'</tbody>';
 
@@ -457,7 +534,7 @@ $('smGrid').innerHTML=ORDER.map(id=>{const p=P[id];const l=p.series[p.series.len
 
 /* USP */
 const USP={
- new:['**냉풍·온풍 + 펫 드라이 한 대**','**토출구만 바꾸면 펫 드라이어**','TBD','TBD','TBD'],
+ new:['**냉온풍 + 펫 드라이 + 탁자, 한 대로 셋**','**키트만 바꾸면 변신**','TBD','TBD','TBD'],
  lg:['**냉풍·온풍·청정 3-in-1**','17분에 5℃↑, 도달 10m+','**V필터 99.999%**','**UV-C 팬살균 99.99%**','**취침 23dB, 단별 소음**'],
  am09:['냉풍+온풍 사계절','**집중·분산 바람 전환**','자동 온도 0~37℃','전도 시 차단','**2.5kg 최경량**'],
  am07:['날개 없는 안전','**공기 15배 증폭**','좌우 70°, 나이트 모드','2.86kg 슬림',''],
@@ -467,16 +544,16 @@ const USP={
  shinil:['날개 없는 저소음','**32단 풍속**','**16만원대 최저가**','반려동물·무드등','']
 };
 $('uspTable').innerHTML=cg(100,COLS.length)+'<thead>'+brh()+'<tr><th>순위</th>'+COLS.map(id=>`<th${dp(id)}${cls(id)}>${head(id)}</th>`).join('')+'</tr></thead><tbody>'+[0,1,2,3,4].map(i=>`<tr><th>${i+1}</th>${COLS.map(id=>`<td${dp(id)}${cls(id)}>${USP[id][i]==='TBD'?'<span class="tbd">TBD</span>':USP[id][i]?md(USP[id][i]):'<span class="na">–</span>'}</td>`).join('')}</tr>`).join('')+'</tbody>';
-const MX=[['토출구 교체',{new:3,lg:0,am09:0,am07:0,th200:1,tf200:0,mf10:0,shinil:0}],['펫·건조',{new:3,lg:0,am09:0,am07:0,th200:0,tf200:0,mf10:0,shinil:1}],['사계절 (냉+온)',{new:3,lg:3,am09:3,am07:0,th200:3,tf200:0,mf10:0,shinil:0}],['소음 수치',{new:3,lg:2,am09:0,am07:1,th200:0,tf200:1,mf10:1,shinil:2}],['살균·위생',{new:2,lg:3,am09:0,am07:1,th200:0,tf200:1,mf10:0,shinil:0}],['스마트·자동',{new:2,lg:1,am09:1,am07:0,th200:2,tf200:0,mf10:3,shinil:0}],['방향 바람',{new:1,lg:1,am09:3,am07:1,th200:3,tf200:3,mf10:3,shinil:0}],['날개 없음',{new:1,lg:1,am09:2,am07:3,th200:1,tf200:2,mf10:2,shinil:2}],['디자인',{new:2,lg:2,am09:2,am07:3,th200:2,tf200:3,mf10:2,shinil:1}],['공기청정',{new:0,lg:3,am09:0,am07:0,th200:0,tf200:0,mf10:1,shinil:0}],['가성비',{new:1,lg:0,am09:0,am07:0,th200:0,tf200:0,mf10:0,shinil:3}]];
+const MX=[['키트 교체·변신',{new:3,lg:0,am09:0,am07:0,th200:1,tf200:0,mf10:0,shinil:0}],['펫·건조',{new:3,lg:0,am09:0,am07:0,th200:0,tf200:0,mf10:0,shinil:1}],['가구형·탁자',{new:3,lg:0,am09:0,am07:0,th200:0,tf200:0,mf10:0,shinil:0}],['사계절 (냉+온)',{new:3,lg:3,am09:3,am07:0,th200:3,tf200:0,mf10:0,shinil:0}],['소음 수치',{new:3,lg:2,am09:0,am07:1,th200:0,tf200:1,mf10:1,shinil:2}],['살균·위생',{new:2,lg:3,am09:0,am07:1,th200:0,tf200:1,mf10:0,shinil:0}],['스마트·자동',{new:2,lg:1,am09:1,am07:0,th200:2,tf200:0,mf10:3,shinil:0}],['방향 바람',{new:1,lg:1,am09:3,am07:1,th200:3,tf200:3,mf10:3,shinil:0}],['날개 없음',{new:1,lg:1,am09:2,am07:3,th200:1,tf200:2,mf10:2,shinil:2}],['디자인',{new:2,lg:2,am09:2,am07:3,th200:2,tf200:3,mf10:2,shinil:1}],['공기청정',{new:0,lg:3,am09:0,am07:0,th200:0,tf200:0,mf10:1,shinil:0}],['가성비',{new:1,lg:0,am09:0,am07:0,th200:0,tf200:0,mf10:0,shinil:3}]];
 const dot=(v,n)=>{const k=n?'n':'l';return v===3?`<span class="dot ${k}3" title="핵심"></span>`:v===2?`<span class="dot ${k}2" title="섹션"></span>`:v===1?`<span class="dot ${k}1" title="언급"></span>`:'<span class="na">–</span>'};
 $('mxTable').innerHTML=cg(100,COLS.length,'<col style="width:90px">')+'<thead>'+brh('<th></th>')+'<tr><th>소구 주제</th>'+COLS.map(id=>`<th${dp(id)}${cls(id)}>${head(id)}</th>`).join('')+'<th>경쟁 강도</th></tr></thead><tbody>'+MX.map(r=>{const c=ORDER.filter(id=>id!=='lg'&&r[1][id]>=2).length;const sat=c>=3?`<span class="sat p">포화 ${c}</span>`:c===2?'<span class="sat c">경쟁 2</span>':`<span class="sat s">공백 ${c}</span>`;return `<tr><th>${r[0]}</th>${COLS.map(id=>`<td${dp(id)}${cls(id)}>${dot(r[1][id],id==='new')}</td>`).join('')}<td>${sat}</td></tr>`}).join('')+'</tbody>';
 
 /* 타깃 */
-const TG={new:['사계절 냉온풍 + 펫 드라이','반려견 가구 455만, 수도권 1~2인·가족','“목욕 후 말리기까지 한 대로”'],lg:['3-in-1 프리미엄','영유아·온도 민감 가구','“한 대로 1년”'],am09:['겨울 온풍 + 여름 선풍','작은 방·욕실 데우는 1~2인','“작은 방 빨리 데우고 여름엔 선풍기”'],am07:['프리미엄 선풍기','아이 안전 우선 가정','“날개 없어 아이 방에 안심”'],th200:['사계절 팬히터 (직구)','샤크 디자인 얼리어답터','“샤크 디자인 그대로 겨울까지”'],tf200:['디자인 선풍기','SNS 신제품족 2030, 반려동물 가정','“나 한 번, 강아지 한 번”'],mf10:['스마트 선풍기','앱·음성 선호, 에어컨 병용','“에어컨 바람을 집 전체로”'],shinil:['가성비 선풍기','20만원 이하, 사무실·육아','“믿을 만한 국산 날개 없는 선풍기”']};
+const TG={new:['변신형 사계절 냉온풍기','반려견 가구 455만 · 소형 주거 1~2인','“여름·겨울·목욕 후 한 대로, 평소엔 탁자”'],lg:['3-in-1 프리미엄','영유아·온도 민감 가구','“한 대로 1년”'],am09:['겨울 온풍 + 여름 선풍','작은 방·욕실 데우는 1~2인','“작은 방 빨리 데우고 여름엔 선풍기”'],am07:['프리미엄 선풍기','아이 안전 우선 가정','“날개 없어 아이 방에 안심”'],th200:['사계절 팬히터 (직구)','샤크 디자인 얼리어답터','“샤크 디자인 그대로 겨울까지”'],tf200:['디자인 선풍기','SNS 신제품족 2030, 반려동물 가정','“나 한 번, 강아지 한 번”'],mf10:['스마트 선풍기','앱·음성 선호, 에어컨 병용','“에어컨 바람을 집 전체로”'],shinil:['가성비 선풍기','20만원 이하, 사무실·육아','“믿을 만한 국산 날개 없는 선풍기”']};
 const rowHead=id=>id==='new'?NEWH:`<span class="pick" data-pick="${P[id].b}">${sw(P[id])}${esc(P[id].s)}</span>`;
 const rowAttr=id=>`${dp(id)}${id==='new'?' class="nw"':''}`;
 $('tgTable').insertAdjacentHTML('beforeend','<thead><tr><th>제품</th><th>포지션</th><th>핵심 타깃</th><th>한마디</th></tr></thead><tbody>'+COLS.map(id=>`<tr${rowAttr(id)}><th>${rowHead(id)}</th><td>${esc(TG[id][0])}</td><td>${esc(TG[id][1])}</td><td>${esc(TG[id][2])}</td></tr>`).join('')+'</tbody>');
-const PER=[['P1 소형견 30대 1~2인','45만원에 펫 드라이까지면 사나?'],['P2 장모·중대형견 가족','드라이룸 대신 노즐로 충분한가?'],['P3 소음 예민 반려동물 가구','몇 dB면 펫 모드를 쓰나?'],['P4 에어로타워 관심층','청정 없이 40~50만원이면 사나?']];
+const PER=[['P1 소형견 30대 1~2인','40~50만원에 펫 드라이·탁자까지면 사나?'],['P2 장모·중대형견 가족','드라이룸 대신 노즐로 충분한가?'],['P3 소음 예민 반려동물 가구','몇 dB면 펫 모드를 쓰나?'],['P4 에어로타워 관심층','청정 없이 40~50만원이면 사나?'],['P5 원룸·소형 주거 1~2인','탁자 겸용이 자리 문제를 푸나?']];
 $('perList').innerHTML=PER.map(p=>`<div><b>${esc(p[0])}</b><span>${esc(p[1])}</span></div>`).join('');
 
 /* 리뷰 표 */
@@ -487,28 +564,46 @@ $('rvTable').insertAdjacentHTML('beforeend','<thead><tr><th>제품</th><th>평�
  ORDER.map(id=>{const r=RV[id];const bar=r.d?`<div class="dist" title="5점→1점">${r.d.map((v,i)=>`<i style="width:${v}%;background:${DC[i]}"></i>`).join('')}</div>`:`<div class="sbar"><i style="width:${r.r/5*100}%"></i></div>`;return `<tr${rowAttr(id)}><th>${rowHead(id)}</th><td><span class="sc">${r.r.toFixed(1)}</span>${bar}</td><td>${r.n.toLocaleString()}건<br>${cred(r.n)}</td><td>${r.pos.map(esc).join('<br>')}</td><td>${r.neg.map(esc).join('<br>')}</td><td class="fine">${esc(r.src)}</td></tr>`}).join('')+'</tbody>');
 
 /* 채널 */
-const CH={new:['펫페어·펫몰 → LG.com·베스트샵','인플루언서 사전 체험, 노즐 번들','펫 채널 먼저, 가전 채널 확장'],lg:['LG.com(구독)·백화점·홈쇼핑·하이마트','첫 구독 최대 30만P','구독·케어'],am09:['쿠팡 공식·하이마트·코스트코','AM09 24.2만, HF1 SSG 40만','구모델 정리 + HF1'],am07:['다나와 372개 몰·해외구매','10월 23.5만 저점','가격 경쟁'],th200:['해외구매','미국 $399.99 → $219.99','국내 출시 주시'],tf200:['공동구매 → G마켓 → 홈쇼핑·이마트','공동구매 2분 완판','SNS 수요 선점'],mf10:['더현대 펫페어·라이브 → 29CM·쿠팡','펫페어 첫 공개 (26.4)','펫·라이프스타일'],shinil:['쿠팡·SK스토아·오픈마켓','카드가 16.1만','홈쇼핑·검색광고']};
+const CH={new:['LG 베스트샵 · LG.com 전용','사전예약 · LG.com 전용 공구 · 키트 혜택','매장 체험 → 온라인·매장 구매'],lg:['LG.com(구독)·백화점·홈쇼핑·하이마트','첫 구독 최대 30만P','구독·케어'],am09:['쿠팡 공식·하이마트·코스트코','AM09 24.2만, HF1 SSG 40만','구모델 정리 + HF1'],am07:['다나와 372개 몰·해외구매','10월 23.5만 저점','가격 경쟁'],th200:['해외구매','미국 $399.99 → $219.99','국내 출시 주시'],tf200:['공동구매 → G마켓 → 홈쇼핑·이마트','공동구매 2분 완판','SNS 수요 선점'],mf10:['더현대 펫페어·라이브 → 29CM·쿠팡','펫페어 첫 공개 (26.4)','펫·라이프스타일'],shinil:['쿠팡·SK스토아·오픈마켓','카드가 16.1만','홈쇼핑·검색광고']};
 $('chTable').insertAdjacentHTML('beforeend','<thead><tr><th>제품</th><th>채널</th><th>판촉·가격</th><th>전략</th></tr></thead><tbody>'+COLS.map(id=>`<tr${rowAttr(id)}><th>${rowHead(id)}</th><td>${esc(CH[id][0])}</td><td>${esc(CH[id][1])}</td><td>${esc(CH[id][2])}</td></tr>`).join('')+'</tbody>');
 
 /* 출처 */
-const SRC=[['LG전자 · 에어로타워 Hit FS065PSKA','https://www.lge.co.kr/product/air-purifier/fs065pska'],['다나와 · 에어로타워 Hit','https://prod.danawa.com/info/?pcode=123436619'],['다나와 · 다이슨 AM-07','https://prod.danawa.com/info/?pcode=2552247'],['다나와 · 다이슨 AM09','https://prod.danawa.com/info/?pcode=102619355'],['다나와 · 드리미 MF10','https://prod.danawa.com/info/?pcode=122631344'],['다나와 · 샤크 TF200SKR','https://prod.danawa.com/info/?pcode=122625733'],['다나와 · 샤크 TH200EU','https://prod.danawa.com/info/?pcode=122721328'],['다나와 · 신일 SIF-HNT32AW','https://prod.danawa.com/info/?pcode=122719188'],['쿠팡 · 신일 상품평','https://www.coupang.com/vp/products/9636928098'],['다이슨 · AM07 공식','https://www.dyson.com/air-treatment/fans-heaters/cool-tower-am07-white-silver'],['다이슨 · AM09 공식 사양','https://support.dyson.co.nz/fansheaters/heater/am09/am09-ja5-white-nickel/specifications'],['다이슨 · HF1 공식 (3분 1℃, 26dB)','https://www.dyson.com/air-treatment/fans-heaters/hot-cool-hf1'],['드리미 · MF10 글로벌 공식','https://global.dreametech.com/products/mf10'],['Currys · 드리미 MF10 (65dB(A))','https://www.currys.co.uk/products/dreame-mf10-bladeless-fan-silver-10301867.html'],['샤크닌자 영국 · TF200','https://www.sharkninja.co.uk/shark-turboblade-multi-directional-cooling-fan-tf200suk/TF200SUK.html'],['샤크닌자 영국 · TH200','https://www.sharkninja.co.uk/shark-turboblade-cool-heat-th200ukwh/TH200UKWH.html'],['샤크닌자 뉴스룸 · TH200 발표','https://newsroom.sharkninja.com/shark-unveils-turboblade-cool-heat-a-powerful-2-in-1-fan-and-heater-that-pivots-and-transforms-to-re-define-year-round-comfort/'],['베스트바이 · TH200 리뷰','https://www.bestbuy.com/site/reviews/name/6644750'],['Ideal Home · TH200 리뷰','https://www.idealhome.co.uk/house-manual/heating/shark-turboblade-cool-and-heat-th200uk-review'],['TechRadar · TH200 리뷰','https://www.techradar.com/home/air-quality/shark-turboblade-cool-heat-review'],['TechRadar · 다이슨 HF1 리뷰','https://www.techradar.com/home/air-quality/dyson-hot-and-cool-hf1-review'],['SSG · 다이슨 HF1','https://www.ssg.com/item/itemView.ssg?itemId=1000844727298'],['아이뉴스24 · 드리미 MF10 사용기','https://www.inews24.com/view/1982323'],['아시아경제 · 드리미 국내 출시·펫페어 (26.4.13)','https://core.asiae.co.kr/article/2026041308153162586'],['아시아경제 · 드리미 여름 가전 4종 (26.6.24)','https://core.asiae.co.kr/article/2026062408511822872'],['동해뉴스 · 샤크 공동구매 완판','https://dhnews.co.kr/news/view/1065590661990139'],['KB경영연구소 · 2025 한국 반려동물 보고서','https://kbthink.com/investment/deepdive/research/250629-2.html'],['아주경제 · 반려견 목욕 후 건조 고충 (2019)','https://www.ajunews.com/view/20190201101202412'],['다나와 · 펫드라이룸 검색','https://search.danawa.com/dsearch.php?query=%ED%8E%AB%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%A3%B8']];
+const SRC=[['LG전자 · 에어로타워 Hit FS065PSKA','https://www.lge.co.kr/product/air-purifier/fs065pska'],['다나와 · 에어로타워 Hit','https://prod.danawa.com/info/?pcode=123436619'],['다나와 · 다이슨 AM-07','https://prod.danawa.com/info/?pcode=2552247'],['다나와 · 다이슨 AM09','https://prod.danawa.com/info/?pcode=102619355'],['다나와 · 드리미 MF10','https://prod.danawa.com/info/?pcode=122631344'],['다나와 · 샤크 TF200SKR','https://prod.danawa.com/info/?pcode=122625733'],['다나와 · 샤크 TH200EU','https://prod.danawa.com/info/?pcode=122721328'],['다나와 · 신일 SIF-HNT32AW','https://prod.danawa.com/info/?pcode=122719188'],['쿠팡 · 신일 상품평','https://www.coupang.com/vp/products/9636928098'],['다이슨 · AM07 공식','https://www.dyson.com/air-treatment/fans-heaters/cool-tower-am07-white-silver'],['다이슨 · AM09 공식 사양','https://support.dyson.co.nz/fansheaters/heater/am09/am09-ja5-white-nickel/specifications'],['다이슨 · HF1 공식 (3분 1℃, 26dB)','https://www.dyson.com/air-treatment/fans-heaters/hot-cool-hf1'],['드리미 · MF10 글로벌 공식','https://global.dreametech.com/products/mf10'],['Currys · 드리미 MF10 (65dB(A))','https://www.currys.co.uk/products/dreame-mf10-bladeless-fan-silver-10301867.html'],['샤크닌자 영국 · TF200','https://www.sharkninja.co.uk/shark-turboblade-multi-directional-cooling-fan-tf200suk/TF200SUK.html'],['샤크닌자 영국 · TH200','https://www.sharkninja.co.uk/shark-turboblade-cool-heat-th200ukwh/TH200UKWH.html'],['샤크닌자 뉴스룸 · TH200 발표','https://newsroom.sharkninja.com/shark-unveils-turboblade-cool-heat-a-powerful-2-in-1-fan-and-heater-that-pivots-and-transforms-to-re-define-year-round-comfort/'],['베스트바이 · TH200 리뷰','https://www.bestbuy.com/site/reviews/name/6644750'],['Ideal Home · TH200 리뷰','https://www.idealhome.co.uk/house-manual/heating/shark-turboblade-cool-and-heat-th200uk-review'],['TechRadar · TH200 리뷰','https://www.techradar.com/home/air-quality/shark-turboblade-cool-heat-review'],['TechRadar · 다이슨 HF1 리뷰','https://www.techradar.com/home/air-quality/dyson-hot-and-cool-hf1-review'],['SSG · 다이슨 HF1','https://www.ssg.com/item/itemView.ssg?itemId=1000844727298'],['아이뉴스24 · 드리미 MF10 사용기','https://www.inews24.com/view/1982323'],['아시아경제 · 드리미 국내 출시·펫페어 (26.4.13)','https://core.asiae.co.kr/article/2026041308153162586'],['아시아경제 · 드리미 여름 가전 4종 (26.6.24)','https://core.asiae.co.kr/article/2026062408511822872'],['동해뉴스 · 샤크 공동구매 완판','https://dhnews.co.kr/news/view/1065590661990139'],['KB경영연구소 · 2025 한국 반려동물 보고서','https://kbthink.com/investment/deepdive/research/250629-2.html'],['아주경제 · 반려견 목욕 후 건조 고충 (2019)','https://www.ajunews.com/view/20190201101202412'],['다나와 · 펫드라이룸 검색','https://search.danawa.com/dsearch.php?query=%ED%8E%AB%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%A3%B8'],['LG전자 · 퓨리케어 오브제컬렉션 에어로퍼니처 출시 (22.12)','https://www.lg.co.kr/media/release/25636'],['이케아 · 스타크빈드 테이블형 공기청정기','https://www.ikea.com/kr/en/p/starkvind-table-with-air-purifier-stained-oak-veneer-white-smart-20461972'],['공정거래위원회 · 추천·보증 등에 관한 표시·광고 심사지침','https://www.law.go.kr/행정규칙/추천ㆍ보증등에관한표시ㆍ광고심사지침']];
 $('srcList').innerHTML=SRC.map(s=>`<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('');
 
+/* v7: 탁자형 선례 · 경쟁 기능 차용 · USP 사다리 · 4P · 로드맵 · 판촉 */
+const FURN=[['nw','신제품(안)','40~50만 <span class="tbd">TBD</span>','<b>냉온풍 + 펫 드라이 + 탁자</b> · 키트 교체'],['lg','LG 에어로퍼니처','54.9만 (22.12)','청정 + 탁자 · 무드등 · 무선충전 상판 · UV 팬살균'],['','이케아 스타크빈드','19.9만','청정 + 탁자 · 앱 · 4.5★ (100)']];
+$('furnTable').insertAdjacentHTML('beforeend','<thead><tr><th>제품</th><th>가격</th><th>기능</th></tr></thead><tbody>'+FURN.map(r=>`<tr${r[0]?dp(r[0]):''}${r[0]==='nw'?' class="nw"':''}><th>${r[0]==='nw'?NEWH:r[0]==='lg'?`<span class="pick" data-pick="lg">${sw(P.lg)}${r[1]}</span>`:r[1]}</th><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('')+'</tbody>');
+const BORROW=[['온도 따라 풍량 자동','mf10','펫 모드: 온도·거리 자동 조절','펫에게 안전'],['ThermoIQ 목표 온도 유지','th200','목표 온도 도달 후 유지','겨울 온풍 체감'],['집중·분산 바람 전환','am09','펫 노즐 집중 · 기본 광역','한 대로 셋'],['전도 시 자동 차단','am09','전도·과열 차단, 탁자 결합 시 잠금','펫·아이 안전'],['피벗·변형 송풍구','th200','키트로 탁자 전환 (교체형)','키트만 바꾸면 변신'],['취침 23dB · 단별 소음','lg','펫 모드 dB 공개','숫자로 조용함'],['UV-C 팬살균 99.99%','lg','털 필터 세척 + 살균 검토','펫 가구 위생'],['무드등 · 무선충전 상판','lg','탁자 키트 상판 편의 (에어로퍼니처)','평소에도 쓰는 가구'],['앱 + 음성 제어','mf10','ThinQ 원터치 펫 모드 · 키트 인식','LG 플랫폼 확장']];
+$('borrowTable').insertAdjacentHTML('beforeend','<thead><tr><th>경쟁 기능</th><th class="c2">출처</th><th><span class="nwt">신제품(안)</span> 반영 <span class="tbd">TBD</span></th><th>USP로</th></tr></thead><tbody>'+BORROW.map(r=>`<tr${dp(r[1])}><th>${esc(r[0])}<div class="fine mo">${rowHead(r[1])}</div></th><td class="c2">${rowHead(r[1])}</td><td class="nw"><span class="arr">→</span> ${esc(r[2])}</td><td><b>${esc(r[3])}</b></td></tr>`).join('')+'</tbody>');
+const LADDER=[['한 대로 셋','냉온풍 · 펫 드라이 · 탁자','경쟁 7종 모두 1~3용도, 탁자 0',['3장면 영상: 여름 · 목욕 후 · 평소','베스트샵 한 자리 3장면 시연']],['키트만 바꾸면 변신','교체형은 우리뿐','TH200은 송풍구 ‘변형’까지만',['교체 시간 초 단위 공개 <span class="tbd">TBD</span>','추가 키트 로드맵 = 재구매 이유']],['펫에게 조용·안전','숫자로 증명','공식 최저 소음 공개 2 / 7',['펫 모드 dB · 온도 상한 공개 <span class="tbd">TBD</span>','수의사 자문 · 인증 <span class="chk">확인필요</span>']],['LG 품질·AS','베스트샵에서 바로','경쟁 1점 리뷰 = 온풍 고장',['베스트샵 설치·AS 안내','히터 부품 보증 연장 <span class="tbd">TBD</span>']]];
+$('uspLadder').innerHTML=LADDER.map(l=>`<div class="ld"><b>${l[0]}</b><span class="fine">${l[1]}</span><div class="now">지금 경쟁: ${esc(l[2])}</div><ul>${l[3].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const P4=[['P','Product · 제품',['냉온풍 + <b>펫 드라이 노즐</b> + <b>탁자 키트</b>','키트 교체 플랫폼 · 추가 키트 로드맵','세부 사양 <span class="tbd">TBD</span>']],['P','Price · 가격',['40~50만원대 <span class="tbd">TBD</span> · HF1 대비 용도 +2','<b>정가 유지</b>, 할인 대신 키트·포인트','경쟁 저점(5월·10~11월)엔 키트 번들']],['P','Place · 유통',['<b>LG 베스트샵</b> 체험·시연·설치·AS','<b>LG.com</b> 사전예약·공구·리뷰 집중','펫페어는 체험만 → QR로 LG.com']],['P','Promotion · 판촉',['사전예약 · 체험단 100명','인플루언서 시딩 → LG.com 전용 공구','봄 펫 · 여름 냉풍 · 가을 온풍 3시즌']]];
+$('p4').innerHTML=P4.map((p,i)=>`<div><div class="k"><i>${i+1}</i><div><b>${p[1].split(' · ')[1]}</b> <span>${p[1].split(' · ')[0]}</span></div></div><ul>${p[2].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const TL=[['1월','준비',['키트 사양·판매가 확정','체험단 100명 모집','베스트샵 교육 자료']],['2월','시딩·티저',['펫·인테리어 인플루언서 시딩','티저 “선풍기야, 탁자야?”']],['3월 중하순','사전예약',['LG.com 사전예약 2주','얼리버드: 추가 키트·포인트','베스트샵 사전 상담·진열']],['4월 1주','출시',['LG.com 라이브','체험단 리뷰 동시 공개','베스트샵 3장면 시연'],1],['4~5월','털갈이·펫페어',['펫 드라이 집중 소구','1차 공구 (LG.com 전용)','포토 리뷰 이벤트']],['6~8월','여름',['냉풍 + 탁자 캠페인','2차 공구']],['9~11월','가을·겨울',['온풍 캠페인 = 2차 론칭','경쟁 저점엔 키트 번들']]];
+$('timeline').innerHTML=TL.map(t=>`<div${t[3]?' class="on"':''}><small>${t[0]}</small><b>${t[1]}</b><ul>${t[2].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+const PROMO=[['사전구매','LG.com',['3월 중하순 2주 사전예약 (안)','정가 동일 · 얼리버드 <b>추가 키트 또는 포인트</b>','베스트샵 사전 상담 → 출시 주 수령'],'KPI 사전예약 수량 TBD',''],
+['공동구매','LG.com 전용 링크',['미드 인플루언서별 3~5일 · 한정 수량','<b>가격은 동일</b>, 혜택은 키트·쿠폰','참고: 샤크 TF200 공구 2분 완판'],'KPI 1회당 판매·전환율 TBD','shark'],
+['인플루언서','3단 구조',['메가 1~2 · 출시 주 라이브','미드 10~20 · 펫·인테리어, 공구','마이크로 50~100 · 체험단','필수 장면: 목욕 후 건조 시간·소음, 탁자 전환'],'유료광고 표기 필수',''],
+['리뷰 마케팅','출시 당일 100건',['체험단 리뷰를 출시일 LG.com에 동시 공개','포토·영상 리뷰 포인트','베스트샵 구매자 QR → LG.com 리뷰','불만(소음·키트 교체)은 FAQ에 즉시 반영'],'KPI 2주 100건 · 평점 4.7+ (안)',''],
+['베스트샵','체험이 곧 판매',['한 자리 3장면 시연: 냉온풍 · 펫 드라이 · 탁자','판매원 화법 “한 대로 셋”','시연 예약은 LG.com에서'],'펫 동반 체험데이 <span class="chk">확인필요</span>','']];
+$('promo').innerHTML=PROMO.map(p=>`<div class="pc"${p[4]?` data-g="${p[4]}"`:''}><h3>${p[0]} <span class="tag">${p[1]}</span></h3><ul class="d">${p[2].map(x=>`<li>${x}</li>`).join('')}</ul><div class="kp">${p[3]}</div></div>`).join('');
+
 /* charts */
-const EXTRA={hf1:{id:'hf1',n:'다이슨 HF1 (벤치마크)',s:'다이슨 HF1',price:38.9,feat:2,type:'냉풍·온풍'},nw:{id:'nw',n:'신제품(안)',s:'신제품(안)',price:45,feat:3,type:'냉풍·온풍·펫 드라이'}};
+const EXTRA={hf1:{id:'hf1',n:'다이슨 HF1 (벤치마크)',s:'다이슨 HF1',price:38.9,feat:2,type:'냉풍·온풍'},nw:{id:'nw',n:'신제품(안)',s:'신제품(안)',price:45,feat:4,type:'냉풍·온풍·펫 드라이·탁자'}};
 const op=id=>act(id)?1:.15;
 const band=(x,a,b,t,h)=>`<rect x="${x(a)}" y="${t}" width="${x(b)-x(a)}" height="${h}" fill="color-mix(in srgb,var(--red) 11%,transparent)"/>`;
 function bindTips(svg,tip,list){svg.querySelectorAll('.hit').forEach(h=>{const o=list[+h.dataset.i];const show=()=>{tip.textContent=o.t;tip.style.left=o.x+'px';tip.style.top=o.y+'px';tip.classList.add('on')};h.addEventListener('mouseenter',show);h.addEventListener('touchstart',show,{passive:true});h.addEventListener('mouseleave',()=>tip.classList.remove('on'));if(o.b&&o.b!=='new')h.addEventListener('click',()=>setBrand(brand===o.b?'':o.b))})}
 function drawPos(){
   const box=$('posChart'),svg=box.querySelector('svg'),tip=box.querySelector('.tip');
-  const W=svg.clientWidth;if(!W)return;const H=Math.max(280,Math.min(380,W*.48)),pl=26,pr=12,pt=22,pb=32;
-  const x=v=>pl+v/85*(W-pl-pr),y=v=>pt+(1-(v-.5)/3)*(H-pt-pb);
+  const W=svg.clientWidth;if(!W)return;const H=Math.max(320,Math.min(400,W*.5)),pl=26,pr=12,pt=22,pb=32;
+  const x=v=>pl+v/85*(W-pl-pr),y=v=>pt+(1-(v-.5)/4)*(H-pt-pb);
   let s=`<rect x="${pl}" y="${pt}" width="${x(50)-pl}" height="${y(1.5)-pt}" fill="color-mix(in srgb,var(--red) 4%,transparent)"/>`+band(x,40,50,pt-16,H-pb-pt+16)+`<text x="${x(45)}" y="${pt-5}" text-anchor="middle" font-size="10.5" style="fill:var(--red)">목표 40~50만</text>`;
   s+=`<line x1="${x(50)}" x2="${x(50)}" y1="${pt}" y2="${H-pb}" stroke="var(--ink3)" stroke-width="1.2" stroke-dasharray="4 3"/><line x1="${pl}" x2="${W-pr}" y1="${y(1.5)}" y2="${y(1.5)}" stroke="var(--ink3)" stroke-width="1.2" stroke-dasharray="4 3"/>`;
   const q=(tx,ty,a,t)=>`<text x="${tx}" y="${ty}" text-anchor="${a}" font-size="11" font-weight="700" style="fill:var(--ink3);letter-spacing:.04em">${t}</text>`;
-  s+=q(pl+6,y(3.42),'start','합리적 다용도')+q(W-pr-4,y(3.42),'end','프리미엄 다용도')+q(W-pr-4,H-pb-6,'end','고가 단일 용도')+q(pl+6,y(1.3),'start','선풍기 레드오션');
+  s+=q(pl+6,y(4.35),'start','합리적 다용도')+q(W-pr-4,y(4.35),'end','프리미엄 다용도')+q(W-pr-4,H-pb-6,'end','고가 단일 용도')+(W<600?'':q(pl+6,y(1.3),'start','선풍기 레드오션'));
   [0,20,40,60,80].forEach(v=>s+=`<text x="${x(v)}" y="${H-pb+15}" text-anchor="middle">${v}만</text>`);
-  [1,2,3].forEach(v=>s+=`<text x="${pl-7}" y="${y(v)+4}" text-anchor="end">${v}</text>`);
+  [1,2,3,4].forEach(v=>s+=`<text x="${pl-7}" y="${y(v)+4}" text-anchor="end">${v}</text>`);
   const off={am07:.28,tf200:-.15,shinil:-.15,mf10:.1,th200:.15,hf1:-.15};
   const lab={shinil:W<600?'down':'left',mf10:'left',am09:'up',lg:'left',th200:'left',nw:'up'};
   const items=ORDER.map(id=>P[id]).concat([EXTRA.hf1,EXTRA.nw]);
