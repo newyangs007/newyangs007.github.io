@@ -228,6 +228,36 @@ body.nob .nbn{display:block}
 .fl div:first-child{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%);padding-left:14px}
 .fl div.buy{background:var(--red);color:#fff}.fl div.buy span{color:#ffe1de}
 .fl b{display:block;font-size:13.5px}.fl span{font-size:12px;color:var(--ink2);line-height:1.35;display:block}
+.hl{animation:hl .9s ease-out}
+@keyframes hl{0%{background:color-mix(in srgb,var(--red) 18%,transparent);box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 18%,transparent);border-radius:6px}100%{background:transparent;box-shadow:0 0 0 4px transparent}}
+.ask span[data-go]{cursor:pointer;transition:background .2s,border-color .2s}
+.ask span[data-go]::after{content:" →";color:var(--red);font-weight:700}
+.ask span[data-go]:hover{background:var(--newbg);border-style:solid}
+.rec{cursor:pointer}
+.zonly{display:none}
+.zc .zonly{display:block;margin-top:4px;padding:8px 10px;border-radius:10px;background:var(--panel);font-size:14px}
+.zc .zonly b{display:block;color:var(--red);font-size:12px;margin-bottom:2px}
+.iph{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.iph>div{border:1px solid var(--line);border-radius:14px;padding:10px;background:var(--bg);display:flex;flex-direction:column;gap:6px;position:relative}
+.iph>div.on{border:1.5px solid var(--red);background:var(--newbg)}
+.iph b{font-size:15px}.iph em{font-style:normal;font-size:12px;color:var(--ink2);font-weight:700;margin-top:-4px}
+.ipn{font:inherit;font-size:13px;text-align:left;border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:5px 10px;cursor:pointer;color:var(--ink);transition:background .2s,border-color .2s}
+.ipn.pri{border-color:var(--red);font-weight:800}
+.ipn.pri::before{content:"★ ";color:var(--red)}
+.ipn:hover{background:var(--newbg)}
+.ift{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.ifb{flex:none;font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid var(--line);background:var(--bg);color:var(--ink2);border-radius:999px;padding:7px 13px;cursor:pointer;min-height:40px;transition:all .2s}
+.ifb span{font-size:11.5px;opacity:.7;margin-left:2px}
+.ifb.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.ifc.off{display:none}
+.ifc.pop{animation:pop .35s cubic-bezier(.3,.8,.2,1)}
+@keyframes pop{0%{opacity:0;transform:translateY(6px) scale(.98)}100%{opacity:1;transform:none}}
+.ifc.spot{animation:spot 1.6s ease-out}
+@keyframes spot{0%,40%{box-shadow:0 0 0 4px var(--red)}100%{box-shadow:0 0 0 0 transparent}}
+.ifc .star{color:var(--red);margin-right:4px}
+#inflAll .ifc.pri{border-color:color-mix(in srgb,var(--red) 55%,var(--line))}
+@media (max-width:760px){.iph{grid-template-columns:1fr}.iph>div{flex-direction:row;flex-wrap:wrap;align-items:center}.iph em{margin:0}}
+@media (prefers-reduced-motion:reduce){.hl,.ifc.pop,.ifc.spot{animation:none}}
 .ifg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
 .ifg.top .ifc{border:1.5px solid var(--red);background:var(--newbg)}
 .ifc{display:flex;flex-direction:column;gap:6px}
@@ -363,7 +393,7 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
     </div>
   </div>
   <div class="dir" id="dirList"></div>
-  <div class="ask"><b>의사결정 요청(안)</b><span>판매가 확정 (40~50만원대)</span><span>기본 동봉 키트: 펫 노즐 · 탁자 상판</span><span>베스트샵 전시: 에어케어 옆 (추천)</span><span>선행 샘플 3월 확보</span><span>임직원 · 일반 사전판매 혜택</span></div>
+  <div class="ask"><b>의사결정 요청(안)</b><span data-go="price">판매가 확정 (40~50만원대)</span><span data-go="pet">기본 동봉 키트: 펫 노즐 · 탁자 상판</span><span data-go="mkt">베스트샵 전시: 에어케어 옆 (추천)</span><span data-go="mkt">선행 샘플 3월 확보</span><span data-go="promo">임직원 · 일반 사전판매 혜택</span></div>
   <div class="figbox sec">
     <h3>포지셔닝 4분면 · 신제품(안)은 ‘합리적 다용도’의 맨 위</h3>
     <p class="fine">가로 다나와 최저가(만원) · 세로 용도 수(냉풍·온풍·청정·건조·탁자) · 붉은 띠 = 목표가 · 점을 누르면 브랜드 강조</p>
@@ -537,9 +567,12 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
 
 <section class="page" id="p-infl" data-t="인플루언서" data-ch="실행" data-nobrand>
   <div class="ph"><span class="no">인플루언서 후보</span><h2>가전 리뷰로 믿게 하고, 털 많은 강아지로 보여 준다</h2><p class="lead"><b>우선 4곳부터 섭외.</b> 출시 주엔 가전 리뷰, 4월 중엔 수의사 검증, 5월 털갈이엔 장모견 채널.</p></div>
-  <h3>① 우선 섭외 4곳 <span class="fine">유튜브 구독자 26.12.27 기준 · 카드를 누르면 크게</span></h3>
+  <h3>한눈에 · 언제 누구를 <span class="fine">이름을 누르면 해당 카드로 이동</span></h3>
+  <div class="iph" id="inflPhase"></div>
+  <h3 class="sec">① 우선 섭외 4곳 <span class="fine">유튜브 구독자 26.12.27 기준 · 카드를 누르면 필수 장면까지 크게</span></h3>
   <div class="ifg top" id="inflTop"></div>
-  <h3 class="sec">② 역할별 후보</h3>
+  <h3 class="sec">② 전체 후보 12팀</h3>
+  <div class="ift" id="inflTabs" role="tablist"></div>
   <div class="ifg" id="inflAll"></div>
   <div class="rec"><b>진행</b><span><b>1~2월</b> 후보 확정·계약 (유료광고 표기)</span><span><b>3월</b> 브리프·필수 장면 (목욕 후 건조 시간·소음 · 탁자 전환)</span><span><b>4월</b> 제품 시딩 → 사전 리뷰 30~50건</span><span><b>5월</b> 털갈이 콘텐츠·공동구매</span></div>
   <div class="rec"><b>보류</b><span>강형욱의 보듬TV 229만 · 2024 논란 이력, 브랜드 안전성 검토 전</span><span>ITSub잇섭 284만 · IT 중심, 펫·생활 맥락 약함</span><span class="chk">섭외 가능 여부·단가·경쟁사(다이슨·샤크) 협업 이력 확인필요</span></div>
@@ -774,18 +807,18 @@ const DPLAN=[['인스타그램','계정 정비 · 소재 촬영 계획','티저 
 ['라이브 · 커뮤니티','카페 제휴 협의','—','카페 체험단 배송','라이브 예고','출시 라이브 · 카페 후기'],
 ['CRM','세그먼트 정의','① 사전 알림 신청','② 회원 선공개 (임직원 → 일반)','③ 베스트샵 시연 초대','④ 구매 후 리뷰·키트 제안']];
 const INFLX=[
-['테크몽','techmong','96만','가전 리뷰','출시 주 롱폼 1편','다이슨 HF1 등과 바람·소음·전력 비교 → 40~50만원 납득',1],
-['가전주부','GJJB.review','44.9만','가전 리뷰','사전판매 기간','생활가전 비교 리뷰 → 구매 직전 검증',1],
-['설채현의 놀로와','knollo_with_dvmseol','32.5만','펫 전문가','4월 중 검증','수의사 관점: 드라이 스트레스·소음',1],
-['사모예드 티코','','23.6만','털 많은 견종','4월 체험 → 출시','장모 대형견 → 건조 시간 단축이 바로 보임',1],
-['자취남','jachinam','102만','라이프·공간','4월 말 집 구경','좁은 집에서 냉온풍기 → 탁자 전환'],
-['디에디트 THE EDIT','','59.5만','라이프·공간','4월 말 · 5월','디자인·탁자 키트·인테리어 장면'],
-['미야옹철의 냥냥펀치','catdoctor','53.7만','펫 전문가','5~8월 (선택)','고양이 수의사: 저소음 건조·여름 냉풍'],
-['윤샘의 강아지상담소','yoonsem_dog','10만','펫 전문가','5월 털갈이','목욕 후 관리 팁 속 자연 노출'],
-['시바견 곰이탱이여우','shibas','73만','털 많은 견종','5월 털갈이','이중모 털갈이 콘텐츠'],
-['아리둥절 (코기)','AritheCorgi','54.3만','털 많은 견종','5월 · 공구 후보','목욕 후 털 말리기 전·후'],
-['우디스토리 (골든)','','10.3만','털 많은 견종','5~6월 · 공구 후보','대형견 목욕 루틴 · 가족 거실'],
-['장모견·반려묘 보호자 30~50명','','1천~5만','마이크로 체험단','4월 중 배송','인스타·블로그 · 털 많은 견종 · 거실 사진 품질']];
+['테크몽','techmong','96만','가전 리뷰','출시 주 롱폼 1편','다이슨 HF1 등과 바람·소음·전력 비교 → 40~50만원 납득',1,'바람 세기·소음 dB 실측, 다이슨 HF1과 나란히'],
+['가전주부','GJJB.review','44.9만','가전 리뷰','사전판매 기간','생활가전 비교 리뷰 → 구매 직전 검증',1,'전력·소음 비교표, 키트 교체 걸리는 시간'],
+['설채현의 놀로와','knollo_with_dvmseol','32.5만','펫 전문가','4월 중 검증','수의사 관점: 드라이 스트레스·소음',1,'드라이 중 반려견 반응·스트레스 신호, 거리·온도 가이드'],
+['사모예드 티코','','23.6만','털 많은 견종','4월 체험 → 출시','장모 대형견 → 건조 시간 단축이 바로 보임',1,'목욕 후 완전 건조까지 시간 (기존 드라이어 대비)'],
+['자취남','jachinam','102만','라이프·공간','4월 말 집 구경','좁은 집에서 냉온풍기 → 탁자 전환',0,'원룸에서 냉온풍기 → 탁자 전환'],
+['디에디트 THE EDIT','','59.5만','라이프·공간','4월 말 · 5월','디자인·탁자 키트·인테리어 장면',0,'디자인 디테일 · 탁자 상판 위 스타일링'],
+['미야옹철의 냥냥펀치','catdoctor','53.7만','펫 전문가','5~8월 (선택)','고양이 수의사: 저소음 건조·여름 냉풍',0,'고양이 반응 · 저소음 모드'],
+['윤샘의 강아지상담소','yoonsem_dog','10만','펫 전문가','5월 털갈이','목욕 후 관리 팁 속 자연 노출',0,'목욕 후 관리 루틴 속 사용'],
+['시바견 곰이탱이여우','shibas','73만','털 많은 견종','5월 털갈이','이중모 털갈이 콘텐츠',0,'털갈이 빗질 후 드라이'],
+['아리둥절 (코기)','AritheCorgi','54.3만','털 많은 견종','5월 · 공구 후보','목욕 후 털 말리기 전·후',0,'목욕 후 전·후 비교'],
+['우디스토리 (골든)','','10.3만','털 많은 견종','5~6월 · 공구 후보','대형견 목욕 루틴 · 가족 거실',0,'대형견 가족 목욕 루틴'],
+['장모견·반려묘 보호자 30~50명','','1천~5만','마이크로 체험단','4월 중 배송','인스타·블로그 · 털 많은 견종 · 거실 사진 품질',0,'사진 3컷 (냉풍·드라이·탁자) + 영상 1개']];
 const INFL=[['메가 · 출시 주','테크몽','96만','가전·IT 리뷰. 다이슨 HF1 등과 바람·소음·전력 비교','출시 주 롱폼 1편'],
 ['메가 · 출시 주','자취남','102만','1인 가구 집 구경. 좁은 집에서 냉온풍기 → 탁자 전환이 자연스럽게 보임','4월 말 집 구경 PPL'],
 ['미드 · 가전 신뢰','가전주부','44.9만','생활가전 비교 리뷰. 구매 직전 고객의 검증 단계','사전판매 기간 비교 리뷰'],
@@ -801,11 +834,18 @@ const INFL=[['메가 · 출시 주','테크몽','96만','가전·IT 리뷰. 다�
 const CRM=[['① 사전 알림 신청','LG.com 회원 전체','티저 “선풍기야, 탁자야?” · 알림 신청 시 혜택','앱 푸시 · 이메일','27.3'],['② 회원 선공개','알림 신청자 · 계절가전·에어로타워 관심/구매 회원','회원 전용 얼리버드 (추가 키트·포인트)','앱 푸시 · 문자 · 이메일','27.4 중'],['③ 매장 시연 초대','LG 베스트샵 회원 (가까운 매장)','3장면 시연 예약 · 방문 혜택','문자 · 카카오 채널','27.4 하순~5월'],['④ 구매 후 케어','구매 고객','사용 가이드 · 키트 교체법 · 리뷰 요청','앱 푸시 · 이메일','구매 7일 · 30일'],['⑤ 크로스셀 · 시즌','구매 고객 · 미구매 관심 회원','추가 키트 · 여름 냉풍 / 가을 온풍 리마인드','앱 푸시 · 이메일','6월 · 9월']];
 $('crmTable').insertAdjacentHTML('beforeend','<thead><tr><th>단계</th><th>대상</th><th>메시지</th><th>채널</th><th>시기 (안)</th></tr></thead><tbody>'+CRM.map(r=>`<tr><th>${r[0]}</th><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`).join('')+'</tbody>');
 {const yt=(n,hd)=>hd?'https://www.youtube.com/@'+hd:'https://www.youtube.com/results?search_query='+encodeURIComponent(n);
-const card=(r,big)=>`<div class="card ifc${big?' big':''}"><div class="ifr"><span class="tag">${esc(r[3])}</span><span class="sub">${esc(r[2])}</span></div><div class="ifn">${esc(r[0])}</div><p>${esc(r[5])}</p><div class="when">${esc(r[4])}</div>${r[3]==='마이크로 체험단'?'':`<a class="yt" href="${yt(r[0],r[1])}" target="_blank" rel="noopener">채널 보기 ↗</a>`}</div>`;
+const sid=n=>'if-'+INFLX.findIndex(r=>r[0]===n);
+const card=(r,big)=>`<div class="card ifc${big?' big':''}${r[6]?' pri':''}" data-g="${esc(r[3])}"${big?'':` id="${sid(r[0])}"`}><div class="ifr"><span class="tag">${esc(r[3])}</span><span class="sub">${esc(r[2])}</span></div><div class="ifn">${r[6]?'<span class="star">★</span>':''}${esc(r[0])}</div><p>${esc(r[5])}</p><div class="when">시기 · ${esc(r[4])}</div><div class="zonly"><b>필수 장면</b>${esc(r[7])}</div>${r[3]==='마이크로 체험단'?'':`<a class="yt" href="${yt(r[0],r[1])}" target="_blank" rel="noopener">채널 보기 ↗</a>`}</div>`;
 $('inflTop').innerHTML=INFLX.filter(r=>r[6]).map(r=>card(r,1)).join('');
-const groups=['가전 리뷰','라이프·공간','펫 전문가','털 많은 견종','마이크로 체험단'];
-$('inflAll').innerHTML=groups.map(g=>{const L=INFLX.filter(r=>r[3]===g&&!r[6]);return L.length?`<div class="ifgrp"><div class="ifh">${g}</div>${L.map(r=>card(r)).join('')}</div>`:''}).join('');
-document.querySelectorAll('.jump[data-go]').forEach(b=>b.addEventListener('click',()=>{location.hash=b.dataset.go}));}
+const groups=['전체','가전 리뷰','라이프·공간','펫 전문가','털 많은 견종','마이크로 체험단'];
+$('inflTabs').innerHTML=groups.map((g,i)=>`<button type="button" class="ifb${i?'':' on'}" data-g="${g}">${g} <span>${g==='전체'?INFLX.length:INFLX.filter(r=>r[3]===g).length}</span></button>`).join('');
+$('inflAll').innerHTML=INFLX.map(r=>card(r)).join('');
+const setG=g=>{document.querySelectorAll('#inflTabs .ifb').forEach(b=>b.classList.toggle('on',b.dataset.g===g));document.querySelectorAll('#inflAll .ifc').forEach(c=>{const show=g==='전체'||c.dataset.g===g;c.classList.toggle('off',!show);if(show){c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')}})};
+$('inflTabs').addEventListener('click',e=>{const b=e.target.closest('.ifb');if(b)setG(b.dataset.g)});
+const PH=[['4월 중','검증 · 체험',['설채현의 놀로와','사모예드 티코','장모견·반려묘 보호자 30~50명']],['4월 중·하','사전판매',['가전주부']],['4월 말','출시 주',['테크몽','자취남','디에디트 THE EDIT'],1],['5월','털갈이 · 공구',['시바견 곰이탱이여우','아리둥절 (코기)','윤샘의 강아지상담소','우디스토리 (골든)']],['5~8월','여름 냉풍',['미야옹철의 냥냥펀치']]];
+$('inflPhase').innerHTML=PH.map(p=>`<div class="${p[3]?'on':''}"><b>${p[0]}</b><em>${p[1]}</em>${p[2].map(n=>`<button type="button" class="ipn${INFLX.find(r=>r[0]===n)[6]?' pri':''}" data-n="${esc(n)}">${esc(n.replace(' 30~50명',''))}</button>`).join('')}</div>`).join('');
+$('inflPhase').addEventListener('click',e=>{const b=e.target.closest('.ipn');if(!b)return;setG('전체');const c=$(sid(b.dataset.n));c.scrollIntoView({behavior:'smooth',block:'center'});c.classList.remove('spot');void c.offsetWidth;c.classList.add('spot');setTimeout(()=>c.classList.remove('spot'),1600)});
+document.querySelectorAll('.jump[data-go],.ask span[data-go]').forEach(b=>b.addEventListener('click',()=>setTimeout(()=>{location.hash=b.dataset.go},180)));}
 $('digiPlan').insertAdjacentHTML('beforeend','<thead><tr><th>채널</th><th>27.1~2 준비</th><th>27.3 티저</th><th>27.4 초·중 제품 준비</th><th class="nw"><span class="nwt">27.4 중·하 → 말 출시</span></th><th>5~8월 펫·여름</th></tr></thead><tbody>'+DPLAN.map(r=>`<tr><th>${r[0]}</th>${r.slice(1).map((c,i)=>`<td${i===3?' class="nw"':''}>${esc(c)}</td>`).join('')}</tr>`).join('')+'</tbody>');
 $('digi').innerHTML=DIGI.map(d=>`<div class="pc"><h3>${d[0]} <span class="tag">${d[1]}</span></h3><ul class="d">${d[2].map(x=>`<li>${x}</li>`).join('')}</ul><div class="when">시기 · ${d[3]}</div><div class="kp">${d[4]}</div></div>`).join('');
 
@@ -923,8 +963,9 @@ addEventListener('hashchange',()=>{const i=hashIdx();if(i>=0&&i!==cur)go(i,false
 const ro=new ResizeObserver(()=>{clearTimeout(window.__rt);window.__rt=setTimeout(()=>{drawAll();moveInd()},60)});ro.observe($('main'));document.querySelectorAll('.chart').forEach(c=>ro.observe(c));
 
 /* tap feedback: 모든 박스·표 행 클릭 효과 */
-const TAPSEL='nav.toc button,.chip,.pager button,.zbtn,.c3c,.ksf>div,.kpi,.card,.pc,.pb,.ld,.p4>div,.dir>div,.sq,.mk>div,.tl>div,.fl>div,.pers>div,.hk>div';
+const TAPSEL='.jump,.ask span,.rec,.ifb,.ipn,.iph>div,.srcb,nav.toc button,.chip,.pager button,.zbtn,.c3c,.ksf>div,.kpi,.card,.pc,.pb,.ld,.p4>div,.dir>div,.sq,.mk>div,.tl>div,.fl>div,.pers>div,.hk>div';
 const RINGSEL='.figbox,.smc,.scroll,.chart';
+const HLSEL='.hero h1,.ph h2,.ph .lead,main h3,main li,main p,.rec>span,.when,.kp';
 document.addEventListener('pointerdown',e=>{
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   const row=e.target.closest('tbody tr');
@@ -933,11 +974,13 @@ document.addEventListener('pointerdown',e=>{
   if(el&&el.matches('.tl>div,.fl>div')){el.classList.remove('tap');void el.offsetWidth;el.classList.add('tap');setTimeout(()=>el.classList.remove('tap'),480);return}
   if(el){const r=el.getBoundingClientRect(),d=Math.max(r.width,r.height)*2.2;el.classList.add('rpl');const s=document.createElement('span');s.className='rp';s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left}px;top:${e.clientY-r.top}px`;el.appendChild(s);setTimeout(()=>s.remove(),650);el.classList.remove('tap');void el.offsetWidth;el.classList.add('tap');setTimeout(()=>el.classList.remove('tap'),480);return}
   const bx=e.target.closest(RINGSEL);
-  if(bx){const b=bx.closest('.figbox,.smc,.scroll')||bx;b.classList.remove('ring');void b.offsetWidth;b.classList.add('ring');setTimeout(()=>b.classList.remove('ring'),650)}
+  if(bx){const b=bx.closest('.figbox,.smc,.scroll')||bx;b.classList.remove('ring');void b.offsetWidth;b.classList.add('ring');setTimeout(()=>b.classList.remove('ring'),650);return}
+  const t=e.target.closest(HLSEL);
+  if(t&&t.closest('main')){t.classList.remove('hl');void t.offsetWidth;t.classList.add('hl');setTimeout(()=>t.classList.remove('hl'),900)}
 },{passive:true});
 
 /* 크게 보기 */
-const ZSEL='.kpi,.card,.pc,.pb,.ld,.p4>div,.dir>div,.sq,.mk>div,.pers>div,.smc,.tl>div,.hk>div,.c3c,.ksf>div,.figbox';
+const ZSEL='.rec,.kpi,.card,.pc,.pb,.ld,.p4>div,.dir>div,.sq,.mk>div,.pers>div,.smc,.tl>div,.hk>div,.c3c,.ksf>div,.figbox';
 document.querySelectorAll('.figbox').forEach(f=>f.insertAdjacentHTML('beforeend','<button class="zbtn" type="button" aria-label="크게 보기">⤢</button>'));
 function openZoom(el){
   const zb=$('zbody');zb.innerHTML='';
