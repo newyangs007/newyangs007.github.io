@@ -266,6 +266,24 @@ tbody tr.flash>*{animation:flash .7s ease-out}
 .zbox .zc .zbtn{display:none}
 .zbox .zc svg{height:auto}
 .zbox .zcap{font-size:12px;color:var(--ink3);margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+/* 3C */
+.c3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;position:relative}
+@media(max-width:900px){.c3{grid-template-columns:minmax(0,1fr)}}
+.c3c{border:1px solid var(--line);border-radius:16px;background:var(--bg);box-shadow:var(--sh);padding:13px 14px;display:grid;gap:8px;align-content:start;border-top:4px solid var(--cc)}
+.c3c .k{display:flex;align-items:center;gap:9px}
+.c3c .k i{font-style:normal;font-family:var(--disp);font-weight:700;font-size:17px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--cc);color:#fff;flex:none}
+.c3c .k b{font-size:15.5px;display:block}.c3c .k small{font-size:11.5px;color:var(--ink3);letter-spacing:.04em}
+.c3c .big{display:flex;gap:14px;flex-wrap:wrap;border-block:1px dashed var(--line);padding:8px 0}
+.c3c .big div b{display:block;font-family:var(--disp);font-size:24px;line-height:1.05}.c3c .big div span{font-size:11.5px;color:var(--ink3)}
+.c3c ul{margin:0;padding-left:16px;display:grid;gap:3px;font-size:13.5px;color:var(--ink2)}.c3c ul b{color:var(--ink)}
+.c3c .so{background:color-mix(in srgb,var(--cc) 9%,var(--bg));border-radius:10px;padding:8px 10px;font-size:13.5px;font-weight:700}
+.c3c .so::before{content:"→ ";color:var(--cc)}
+.ksf{margin-top:10px;background:var(--hero);color:#fff;border-radius:16px;padding:13px 16px;display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:12px;align-items:center}
+.ksf>b{font-size:12px;letter-spacing:.06em;color:#ff8a80;line-height:1.3}
+.ksf div{border-left:1px solid #ffffff2e;padding-left:12px}
+.ksf div span{display:block;font-family:var(--disp);font-size:13px;color:#ff8a80}
+.ksf div p{font-size:14px;font-weight:700;color:#fff}
+@media(max-width:800px){.ksf{grid-template-columns:minmax(0,1fr)}.ksf div{border-left:0;border-top:1px solid #ffffff2e;padding:8px 0 0}}
 /* act */
 .swot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media(max-width:640px){.swot{grid-template-columns:minmax(0,1fr)}}
@@ -417,8 +435,11 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
   <div class="scroll"><table class="tbl" id="rvTable" style="min-width:860px"><colgroup><col style="width:130px"><col style="width:120px"><col style="width:120px"><col><col><col style="width:18%"></colgroup></table></div>
 </section>
 
-<section class="page" id="p-act" data-t="SWOT·인사이트" data-ch="전략" data-nobrand>
-  <div class="ph"><span class="no">실행 인사이트</span><h2>SWOT → 제품 개선 → 마케팅 → PDP</h2></div>
+<section class="page" id="p-act" data-t="3C·SWOT" data-ch="전략" data-nobrand>
+  <div class="ph"><span class="no">3C · 실행 인사이트</span><h2>3C → SWOT → 제품 개선 → 마케팅 → PDP</h2><p class="lead"><b>고객은 ‘조용한 펫 건조·공간’을, 경쟁은 ‘용도’를 비워 뒀고, 우리는 ‘LG 채널·탁자형 경험’이 있다.</b></p></div>
+  <div class="c3" id="c3"></div>
+  <div class="ksf" id="ksf"></div>
+  <h3 class="sec">SWOT</h3>
   <div class="swot" id="swot"></div>
   <h3 class="sec">개선해야 할 제품 <span class="fine">경쟁 리뷰 불만 → 신제품(안) 사양</span></h3>
   <div class="scroll"><table class="flow" id="impTable" style="min-width:600px"><colgroup><col style="width:24%"><col style="width:42%"><col></colgroup></table></div>
@@ -566,6 +587,15 @@ const DIR=[['포지션','40~50만원 ‘변신형’ 냉온풍기','HF1과 같�
 $('dirList').innerHTML=DIR.map(d=>`<div><span>${d[0]}</span><b>${esc(d[1])}</b><p>${esc(d[2])}</p></div>`).join('');
 
 /* 실행 인사이트 */
+/* 3C */
+const C3=[['C','Customer · 고객','var(--slate)',[['591만','반려가구 26.7%'],['46~76만','펫드라이룸 가격']],
+  ['반려견 455만 가구 · 수도권 51.7% (KB)','목욕 후 <b>말리기</b>가 가장 힘든 일 (아주경제)','경쟁 리뷰 불만 = <b>고단 소음 · 근거리 온풍</b>','한 대로 사계절 + 자리 절약 니즈 <span class="tag">가설</span>'],'조용한 펫 건조 + 자리 안 차지'],
+ ['C','Competitor · 경쟁','var(--c2)',[['0 / 7','키트 교체·탁자형'],['15~31%','정가 대비 하락']],
+  ['정면 경쟁 = <b>다이슨 HF1</b> 40만 · 2용도 · 3분/1℃','경쟁 소구는 모두 <b>방향 바람·날개 없음</b>','공식몰은 리뷰·혜택 앞세움 · 소음 공개 2 / 5','샤크 TH200 국내 미출시 · 드리미 펫페어 런칭'],'기능은 레드오션, ‘용도’는 빈칸'],
+ ['C','Company · 자사','var(--red)',[['27.4','1주 출시'],['40~50만','목표가 (TBD)']],
+  ['에어로타워 25dB · UV 팬살균 · <b>펫 특화필터</b> 소구 경험','에어로퍼니처(22.12)로 <b>탁자형</b> 경험','<b>베스트샵 체험 + LG.com 전용</b> → 가격 방어','제약: AS는 LG 아님 · 공기청정 없음 · 설명 비용'],'LG 채널에서 보고 사는 변신형']];
+$('c3').innerHTML=C3.map(c=>`<div class="c3c" style="--cc:${c[2]}"><div class="k"><i>${c[0]}</i><div><small>${c[1].split(' · ')[0].toUpperCase()}</small><b>${c[1].split(' · ')[1]}</b></div></div><div class="big">${c[3].map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('')}</div><ul>${c[4].map(x=>`<li>${x}</li>`).join('')}</ul><div class="so">${c[5]}</div></div>`).join('');
+$('ksf').innerHTML='<b>3C 교집합<br>핵심 성공 요인</b>'+[['KSF 1','3장면(냉온풍·펫 드라이·탁자)을 매장·영상에서 보여 준다'],['KSF 2','소음·건조 시간·온도를 숫자로 먼저 공개한다'],['KSF 3','정가 유지 + 키트 혜택, 전용 채널로 가격을 지킨다']].map(k=>`<div><span>${k[0]}</span><p>${k[1]}</p></div>`).join('');
 const SW=[['s','S','강점',['<b>키트 교체·탁자형 0 / 7</b>','냉온풍 · 펫 드라이 · 탁자 <b>한 대</b>','에어로타워 저소음·살균, 에어로퍼니처 탁자형 경험','<b>베스트샵</b> 체험 · LG.com 신뢰']],
 ['w','W','약점',['새 카테고리, <b>설명 비용</b>','키트 교체 번거로움 우려','<b>전용 채널</b> → 오픈마켓·가격비교 노출 적음','<b>AS는 LG 아님</b> → 주체·절차 안내 필요','공기청정 없음']],
 ['o','O','기회',['<b>반려가구 591만</b> · 펫드라이룸 46~76만원','<b>4월 출시 = 봄 털갈이·펫페어 시즌</b>','경쟁 소음·살균 수치 <b>미공개</b>','전용 채널 → <b>가격 하락 방어</b>']],
@@ -822,7 +852,7 @@ addEventListener('hashchange',()=>{const i=hashIdx();if(i>=0&&i!==cur)go(i,false
 const ro=new ResizeObserver(()=>{clearTimeout(window.__rt);window.__rt=setTimeout(()=>{drawAll();moveInd()},60)});ro.observe($('main'));document.querySelectorAll('.chart').forEach(c=>ro.observe(c));
 
 /* tap feedback: 모든 박스·표 행 클릭 효과 */
-const TAPSEL='nav.toc button,.chip,.pager button,.zbtn,.kpi,.card,.pc,.pb,.ld,.p4>div,.dir>div,.sq,.mk>div,.tl>div,.fl>div,.pers>div,.hk>div';
+const TAPSEL='nav.toc button,.chip,.pager button,.zbtn,.c3c,.ksf>div,.kpi,.card,.pc,.pb,.ld,.p4>div,.dir>div,.sq,.mk>div,.tl>div,.fl>div,.pers>div,.hk>div';
 const RINGSEL='.figbox,.smc,.scroll,.chart';
 document.addEventListener('pointerdown',e=>{
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
@@ -836,7 +866,7 @@ document.addEventListener('pointerdown',e=>{
 },{passive:true});
 
 /* 크게 보기 */
-const ZSEL='.kpi,.card,.pc,.pb,.ld,.p4>div,.dir>div,.sq,.mk>div,.pers>div,.smc,.tl>div,.hk>div,.figbox';
+const ZSEL='.kpi,.card,.pc,.pb,.ld,.p4>div,.dir>div,.sq,.mk>div,.pers>div,.smc,.tl>div,.hk>div,.c3c,.ksf>div,.figbox';
 document.querySelectorAll('.figbox').forEach(f=>f.insertAdjacentHTML('beforeend','<button class="zbtn" type="button" aria-label="크게 보기">⤢</button>'));
 function openZoom(el){
   const zb=$('zbody');zb.innerHTML='';
