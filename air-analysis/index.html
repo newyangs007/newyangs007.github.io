@@ -228,6 +228,20 @@ body.nob .nbn{display:block}
 .fl div:first-child{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%);padding-left:14px}
 .fl div.buy{background:var(--red);color:#fff}.fl div.buy span{color:#ffe1de}
 .fl b{display:block;font-size:13.5px}.fl span{font-size:12px;color:var(--ink2);line-height:1.35;display:block}
+.ifg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.ifg.top .ifc{border:1.5px solid var(--red);background:var(--newbg)}
+.ifc{display:flex;flex-direction:column;gap:6px}
+.ifc .ifr{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ifc .sub{font-size:13px;font-weight:800;color:var(--ink2)}
+.ifc .ifn{font-size:17px;font-weight:800;line-height:1.25}
+.ifc.big .ifn{font-size:20px}
+.ifc.big .sub{font-size:15px;color:var(--red)}
+.ifc p{margin:0;font-size:13.5px;color:var(--ink2)}
+.ifc .when{font-size:12.5px;font-weight:700;color:var(--ink)}
+.ifc .yt{margin-top:auto;font-size:12.5px;font-weight:700;color:var(--red);text-decoration:none}
+.ifgrp{display:flex;flex-direction:column;gap:8px}
+.ifh{font-size:12px;font-weight:800;color:var(--red);letter-spacing:.04em}
+.jump{margin-top:14px;width:100%;text-align:left;font:inherit;font-size:14px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--red);background:var(--newbg);color:var(--ink);cursor:pointer}
 .pc .when{font-size:12.5px;color:var(--ink2);margin-top:6px}
 #promo{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
 .mo{display:none}
@@ -355,6 +369,7 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
     <p class="fine">가로 다나와 최저가(만원) · 세로 용도 수(냉풍·온풍·청정·건조·탁자) · 붉은 띠 = 목표가 · 점을 누르면 브랜드 강조</p>
     <div class="chart" id="posChart"><svg role="img" aria-label="가격 대비 용도 수 4분면"></svg><div class="tip"></div></div>
   </div>
+  <button type="button" class="jump" data-go="infl"><b>인플루언서 후보 12팀</b> · 우선 4곳 테크몽 · 가전주부 · 설채현의 놀로와 · 사모예드 티코 → 10 인플루언서 탭</button>
 </section>
 
 <section class="page" id="p-spec" data-t="제품·USP" data-ch="경쟁 분석">
@@ -514,14 +529,21 @@ summary{cursor:pointer;font-weight:700;font-size:14px}
   <h3 class="sec">디지털 마케팅 플랜 <span class="fine">월별 (안) · 예산·KPI 목표 TBD</span></h3>
   <div class="scroll"><table class="tbl" id="digiPlan" style="min-width:940px"><colgroup><col style="width:118px"><col><col><col><col><col></colgroup></table></div>
   <div class="rec"><b>KPI</b><span><b>3월</b> 사전 알림 신청 수</span><span><b>4월</b> 사전 리뷰 30~50건 · 사전판매 전환</span><span><b>출시 후</b> 브랜드 검색량 · LG.com 유입 · UGC 수</span><span class="chk">목표 수치 TBD</span></div>
-  <h3 class="sec">인플루언서 제안 <span class="tag">후보</span> <span class="fine">유튜브 구독자 26.12.27 기준 · 섭외 가능 여부·단가·경쟁사 협업 이력 확인필요</span></h3>
-  <div class="scroll"><table class="tbl" id="inflTable" style="min-width:880px"><colgroup><col style="width:150px"><col style="width:180px"><col style="width:72px"><col><col style="width:160px"></colgroup></table></div>
-  <div class="rec"><b>제안(안)</b><span><b>우선 4곳</b> 테크몽 · 가전주부 · 설채현의 놀로와 · 사모예드 티코</span><span><b>펫 장면은 털 많은 견종</b> (사모예드·시바·코기·골든) → 건조 시간이 바로 보임</span><span><b>보류</b> 강형욱의 보듬TV (2024 논란 이력, 브랜드 안전성 검토 전) · 잇섭 (IT 중심, 펫·생활 맥락 약함)</span></div>
+  <button type="button" class="jump" data-go="infl">인플루언서 후보 12팀은 <b>10 인플루언서</b> 탭에서 한눈에 보기 →</button>
   <h3 class="sec">CRM <span class="fine">LG.com 회원 · LG 베스트샵 회원 대상 · 광고성 정보는 수신 동의 회원에게만, ‘(광고)’ 표기</span></h3>
   <div class="scroll"><table class="tbl" id="crmTable" style="min-width:820px"><colgroup><col style="width:130px"><col style="width:24%"><col><col style="width:17%"><col style="width:13%"></colgroup></table></div>
   <p class="fine" style="margin-top:10px">인플루언서·블로그는 ‘유료광고·협찬’, 임직원 리뷰는 ‘임직원 구매’ 표기 필수(추천·보증 심사지침). 공동구매도 LG.com 전용 링크로만 진행해 판매가를 통일한다.</p>
 </section>
 
+<section class="page" id="p-infl" data-t="인플루언서" data-ch="실행" data-nobrand>
+  <div class="ph"><span class="no">인플루언서 후보</span><h2>가전 리뷰로 믿게 하고, 털 많은 강아지로 보여 준다</h2><p class="lead"><b>우선 4곳부터 섭외.</b> 출시 주엔 가전 리뷰, 4월 중엔 수의사 검증, 5월 털갈이엔 장모견 채널.</p></div>
+  <h3>① 우선 섭외 4곳 <span class="fine">유튜브 구독자 26.12.27 기준 · 카드를 누르면 크게</span></h3>
+  <div class="ifg top" id="inflTop"></div>
+  <h3 class="sec">② 역할별 후보</h3>
+  <div class="ifg" id="inflAll"></div>
+  <div class="rec"><b>진행</b><span><b>1~2월</b> 후보 확정·계약 (유료광고 표기)</span><span><b>3월</b> 브리프·필수 장면 (목욕 후 건조 시간·소음 · 탁자 전환)</span><span><b>4월</b> 제품 시딩 → 사전 리뷰 30~50건</span><span><b>5월</b> 털갈이 콘텐츠·공동구매</span></div>
+  <div class="rec"><b>보류</b><span>강형욱의 보듬TV 229만 · 2024 논란 이력, 브랜드 안전성 검토 전</span><span>ITSub잇섭 284만 · IT 중심, 펫·생활 맥락 약함</span><span class="chk">섭외 가능 여부·단가·경쟁사(다이슨·샤크) 협업 이력 확인필요</span></div>
+</section>
 <section class="page" id="p-src" data-t="출처" data-ch="부록" data-hide>
   <div class="ph"><span class="no">출처·점검</span><h2>출처와 팩트 점검</h2></div>
   <ul class="d" style="margin-bottom:14px">
@@ -751,6 +773,19 @@ const DPLAN=[['인스타그램','계정 정비 · 소재 촬영 계획','티저 
 ['퍼포먼스','타깃 세그먼트 설계','티저 반응자 모수 쌓기','—','리타게팅 → 사전판매 페이지','구매 유사 타깃 확장'],
 ['라이브 · 커뮤니티','카페 제휴 협의','—','카페 체험단 배송','라이브 예고','출시 라이브 · 카페 후기'],
 ['CRM','세그먼트 정의','① 사전 알림 신청','② 회원 선공개 (임직원 → 일반)','③ 베스트샵 시연 초대','④ 구매 후 리뷰·키트 제안']];
+const INFLX=[
+['테크몽','techmong','96만','가전 리뷰','출시 주 롱폼 1편','다이슨 HF1 등과 바람·소음·전력 비교 → 40~50만원 납득',1],
+['가전주부','GJJB.review','44.9만','가전 리뷰','사전판매 기간','생활가전 비교 리뷰 → 구매 직전 검증',1],
+['설채현의 놀로와','knollo_with_dvmseol','32.5만','펫 전문가','4월 중 검증','수의사 관점: 드라이 스트레스·소음',1],
+['사모예드 티코','','23.6만','털 많은 견종','4월 체험 → 출시','장모 대형견 → 건조 시간 단축이 바로 보임',1],
+['자취남','jachinam','102만','라이프·공간','4월 말 집 구경','좁은 집에서 냉온풍기 → 탁자 전환'],
+['디에디트 THE EDIT','','59.5만','라이프·공간','4월 말 · 5월','디자인·탁자 키트·인테리어 장면'],
+['미야옹철의 냥냥펀치','catdoctor','53.7만','펫 전문가','5~8월 (선택)','고양이 수의사: 저소음 건조·여름 냉풍'],
+['윤샘의 강아지상담소','yoonsem_dog','10만','펫 전문가','5월 털갈이','목욕 후 관리 팁 속 자연 노출'],
+['시바견 곰이탱이여우','shibas','73만','털 많은 견종','5월 털갈이','이중모 털갈이 콘텐츠'],
+['아리둥절 (코기)','AritheCorgi','54.3만','털 많은 견종','5월 · 공구 후보','목욕 후 털 말리기 전·후'],
+['우디스토리 (골든)','','10.3만','털 많은 견종','5~6월 · 공구 후보','대형견 목욕 루틴 · 가족 거실'],
+['장모견·반려묘 보호자 30~50명','','1천~5만','마이크로 체험단','4월 중 배송','인스타·블로그 · 털 많은 견종 · 거실 사진 품질']];
 const INFL=[['메가 · 출시 주','테크몽','96만','가전·IT 리뷰. 다이슨 HF1 등과 바람·소음·전력 비교','출시 주 롱폼 1편'],
 ['메가 · 출시 주','자취남','102만','1인 가구 집 구경. 좁은 집에서 냉온풍기 → 탁자 전환이 자연스럽게 보임','4월 말 집 구경 PPL'],
 ['미드 · 가전 신뢰','가전주부','44.9만','생활가전 비교 리뷰. 구매 직전 고객의 검증 단계','사전판매 기간 비교 리뷰'],
@@ -765,8 +800,13 @@ const INFL=[['메가 · 출시 주','테크몽','96만','가전·IT 리뷰. 다�
 ['마이크로 · 체험단','장모견·반려묘 보호자 30~50명','1천~5만','인스타·네이버 블로그. 선정 기준: 털 많은 견종 · 거실 사진 품질 · 목욕 루틴 콘텐츠','4월 중 배송 → 사전 리뷰']];
 const CRM=[['① 사전 알림 신청','LG.com 회원 전체','티저 “선풍기야, 탁자야?” · 알림 신청 시 혜택','앱 푸시 · 이메일','27.3'],['② 회원 선공개','알림 신청자 · 계절가전·에어로타워 관심/구매 회원','회원 전용 얼리버드 (추가 키트·포인트)','앱 푸시 · 문자 · 이메일','27.4 중'],['③ 매장 시연 초대','LG 베스트샵 회원 (가까운 매장)','3장면 시연 예약 · 방문 혜택','문자 · 카카오 채널','27.4 하순~5월'],['④ 구매 후 케어','구매 고객','사용 가이드 · 키트 교체법 · 리뷰 요청','앱 푸시 · 이메일','구매 7일 · 30일'],['⑤ 크로스셀 · 시즌','구매 고객 · 미구매 관심 회원','추가 키트 · 여름 냉풍 / 가을 온풍 리마인드','앱 푸시 · 이메일','6월 · 9월']];
 $('crmTable').insertAdjacentHTML('beforeend','<thead><tr><th>단계</th><th>대상</th><th>메시지</th><th>채널</th><th>시기 (안)</th></tr></thead><tbody>'+CRM.map(r=>`<tr><th>${r[0]}</th><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`).join('')+'</tbody>');
+{const yt=(n,hd)=>hd?'https://www.youtube.com/@'+hd:'https://www.youtube.com/results?search_query='+encodeURIComponent(n);
+const card=(r,big)=>`<div class="card ifc${big?' big':''}"><div class="ifr"><span class="tag">${esc(r[3])}</span><span class="sub">${esc(r[2])}</span></div><div class="ifn">${esc(r[0])}</div><p>${esc(r[5])}</p><div class="when">${esc(r[4])}</div>${r[3]==='마이크로 체험단'?'':`<a class="yt" href="${yt(r[0],r[1])}" target="_blank" rel="noopener">채널 보기 ↗</a>`}</div>`;
+$('inflTop').innerHTML=INFLX.filter(r=>r[6]).map(r=>card(r,1)).join('');
+const groups=['가전 리뷰','라이프·공간','펫 전문가','털 많은 견종','마이크로 체험단'];
+$('inflAll').innerHTML=groups.map(g=>{const L=INFLX.filter(r=>r[3]===g&&!r[6]);return L.length?`<div class="ifgrp"><div class="ifh">${g}</div>${L.map(r=>card(r)).join('')}</div>`:''}).join('');
+document.querySelectorAll('.jump[data-go]').forEach(b=>b.addEventListener('click',()=>{location.hash=b.dataset.go}));}
 $('digiPlan').insertAdjacentHTML('beforeend','<thead><tr><th>채널</th><th>27.1~2 준비</th><th>27.3 티저</th><th>27.4 초·중 제품 준비</th><th class="nw"><span class="nwt">27.4 중·하 → 말 출시</span></th><th>5~8월 펫·여름</th></tr></thead><tbody>'+DPLAN.map(r=>`<tr><th>${r[0]}</th>${r.slice(1).map((c,i)=>`<td${i===3?' class="nw"':''}>${esc(c)}</td>`).join('')}</tr>`).join('')+'</tbody>');
-$('inflTable').insertAdjacentHTML('beforeend','<thead><tr><th>역할</th><th>채널 (후보)</th><th>구독자</th><th>왜 · 장면</th><th>시기 (안)</th></tr></thead><tbody>'+INFL.map(r=>`<tr><th>${esc(r[0])}</th><td><b>${esc(r[1])}</b></td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`).join('')+'</tbody>');
 $('digi').innerHTML=DIGI.map(d=>`<div class="pc"><h3>${d[0]} <span class="tag">${d[1]}</span></h3><ul class="d">${d[2].map(x=>`<li>${x}</li>`).join('')}</ul><div class="when">시기 · ${d[3]}</div><div class="kp">${d[4]}</div></div>`).join('');
 
 /* charts */
